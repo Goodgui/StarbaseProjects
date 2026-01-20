@@ -1,0 +1,33 @@
+
+{
+    "title": "Cargo Lock Frame",
+    "summary": "A cargo lock frame is formed from a series of components, which -- when properly assembled -- holds objects within it in static place. Because of this, cargo lock frames are optimal for transportation of cargo of any kind. The cargo lock frame can be transported inside a spaceship, with a cargo beam, or even by hand.",
+    "tiers": [
+        {
+            "name": "Cargo Lock Frame",
+            "size": "",
+            "mass": "",
+            "volume": "",
+            "corrosionResistance": "",
+            "composition": {},
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "CargoFrameState",
+                    "description": "Is the force field on or off",
+                    "range": "0 - 1"
+                }
+            ],
+            "other": {
+                "electricIn": "1 e/s per cubic meter of volume",
+                "components": ["Cargo lock frame", "Cargo lock controller"]
+            }
+        }
+    ],
+    "other": {
+        "function": "Freezes objects in place",
+        "instructions": "In order to function, the cargo lock frame needs to be constructed properly from specific individual components, consisting of multiple side pieces, and eight corner pieces.<br> When the frame is constructed and bolted together, a device controller is attached to it and power is provided, cargo lock frame can be activated, locking cargo inside it in place.<br> Cargo lock frames on/off state can be controlled with buttons and levers, or with YOLOL.<br> Cargo mass is evenly distributed between all cargo lock frame parts. Power consumption when turned on: 1 electricity per second for each cubic meter. Physical objects cannot penetrate the lock frame field once activated, but the following beams will penetrate the lock frame field while active (blue):",
+        "note": "Tractor Beam will penetrate the lock frame field but will not pull or push objects once they are inside an activated lock frame field. They can however pull or push objects through (outside) the field. Mining Lasers can penetrate the lock frame field. Cargo Lock beams can penetrate the lock frame field although this is largely pointless because the lock frame field holds any objects inside in stasis. Range Finder beams cannot penetrate the lock frame field, they will register the field exterior as the distance.",
+        "auto_bolting": "Auto bolting does not currently bolt the lock frames together (as of 18th August 2021). Auto bolting will bolt the lock frames to any adjacent beams but not other lock frames. The lock frame will still power up though (last tested 28th September 2021)."
+    }
+}

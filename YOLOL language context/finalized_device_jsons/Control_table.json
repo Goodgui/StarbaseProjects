@@ -1,0 +1,83 @@
+
+{
+    "title": "Control table",
+    "summary": "Control tables are comprised of a variety of parts, and can be configured to suit a user's needs. They provide a wealth of modular interfaces for control devices (eg: levers, buttons), eliminating the need to cable each individual device and keeping your ship tidy. Unlike traditional wires, control tables provide access to the data network through their flat faces, allowing appropriate devices (eg: hybrid buttons, levers, etc.) to snap and connect to the data network through contact alone. Control tables can also connect to other control tables when they are snapped on top of one another, allowing complex builds to be easily controlled at a single area of a ship or station. A device mounted to a control table shares its access with every other device connected to the control table, enabling users to get creative with how they connect the table to the network at large. Control tables come in a variety of sizes, but only the Control Table Stand 45° (Small) has a socket directly attached to it.",
+    "tiers": [
+        {
+            "name": "45° stand (socketed)",
+            "size": "24 x 48 x 24 cm",
+            "mass": 174.32,
+            "volume": 17.52,
+            "corrosionResistance": 410,
+            "composition": {
+                "bastium": "45%",
+                "ajatite": "40%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "45° stand",
+            "size": "24 x 48 x 24 cm",
+            "mass": 57.21,
+            "volume": 5.75,
+            "corrosionResistance": 410,
+            "composition": {
+                "bastium": "45%",
+                "ajatite": "40%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Control table 24×72",
+            "size": "72 x 24 x 3 cm",
+            "mass": 68.26,
+            "volume": 6.86,
+            "corrosionResistance": 410,
+            "composition": {
+                "bastium": "45%",
+                "ajatite": "40%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Control table 48×72",
+            "size": "72 x 48 x 3 cm",
+            "mass": 136.61,
+            "volume": 13.73,
+            "corrosionResistance": 410,
+            "composition": {
+                "bastium": "45%",
+                "ajatite": "40%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Control table 72×72",
+            "size": "72 x 72 x 3 cm",
+            "mass": 204.87,
+            "volume": 20.59,
+            "corrosionResistance": 410,
+            "composition": {
+                "bastium": "45%",
+                "ajatite": "40%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

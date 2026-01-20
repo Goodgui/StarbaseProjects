@@ -1,0 +1,274 @@
+
+{
+  "title": "Buttons",
+  "summary": "Buttons come in many different shapes, sizes, and colors, but all serve the same purpose: Toggling device field values. While some buttons like the simple button 12×12 or the switch can only toggle between preset values, others can have customized on and off states applied when triggered. This is particularly useful to avoid using YOLOL to interpret button states.",
+  "tiers": [
+    {
+      "name": "Hybrid button",
+      "size": "24 x 24 x 6 cm",
+      "mass": 16.6,
+      "volume": 1.67,
+      "corrosionResistance": 489,
+      "composition": {
+        "bastium": "35.3%",
+        "ajatite": "29.94%",
+        "vokarium": "19.89%",
+        "nhurgite": "14.87%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "ButtonOnStateValue / ButtonOffStateValue"
+        },
+        {
+          "name": "ButtonOnStateValue",
+          "description": "Controls the value when pressed",
+          "range": ""
+        },
+        {
+          "name": "ButtonOffStateValue",
+          "description": "Controls the value when released",
+          "range": ""
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Simple button 12×12 cm",
+      "size": "12 x 12 x 6 cm",
+      "mass": 4.27,
+      "volume": 0.43,
+      "corrosionResistance": 420,
+      "composition": {
+        "bastium": "40%",
+        "ajatite": "40%",
+        "vokarium": "20%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "0/1"
+        },
+        {
+          "name": "ButtonColor",
+          "description": "Sets the color of the button.",
+          "range": "0 = Blue, 1 = Red, 2 = Green, 3 = White, Anything else = Blue"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Simple button 12×24 cm",
+      "size": "12 x 24 x 6 cm",
+      "mass": 8.66,
+      "volume": 0.87,
+      "corrosionResistance": 420,
+      "composition": {
+        "bastium": "40.22%",
+        "ajatite": "39.85%",
+        "vokarium": "19.93%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "0/1"
+        },
+        {
+          "name": "ButtonColor",
+          "description": "Sets the color of the button.",
+          "range": "0 = Blue, 1 = Red, 2 = Green, 3 = White, Anything else = Blue"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Small button",
+      "size": "30 x 30 x 36 cm",
+      "mass": 127.36,
+      "volume": 12.80,
+      "corrosionResistance": 360,
+      "composition": {
+        "bastium": "70%",
+        "vokarium": "30%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "ButtonOnStateValue / ButtonOffStateValue"
+        },
+        {
+          "name": "ButtonOnStateValue",
+          "description": "Controls the value when pressed",
+          "range": ""
+        },
+        {
+          "name": "ButtonOffStateValue",
+          "description": "Controls the value when released",
+          "range": ""
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Switch 12×24",
+      "size": "24 x 12 x 12 cm",
+      "mass": 786,
+      "volume": 0.79,
+      "corrosionResistance": 360,
+      "composition": {
+        "bastium": "70.07%",
+        "vokarium": "29.93%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "SwitchState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "-1/0/1"
+        },
+        {
+          "name": "SwitchColor",
+          "description": "Sets the color of the button.",
+          "range": "0 = Black, 1 = Red, 2 = Orange, 3 = Green, 4 = Blue, Anything else = Black"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Twist handle",
+      "size": "24 x 24 x 30 cm",
+      "mass": 64.1,
+      "volume": 6.44,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "ButtonOnStateValue / ButtonOffStateValue"
+        },
+        {
+          "name": "ButtonOnStateValue",
+          "description": "Controls the value when pressed",
+          "range": ""
+        },
+        {
+          "name": "ButtonOffStateValue",
+          "description": "Controls the value when released",
+          "range": ""
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Safety lid button (round)",
+      "size": "24 x 24 x 12 cm",
+      "mass": 22.8,
+      "volume": 2.29,
+      "corrosionResistance": 480,
+      "composition": {
+        "bastium": "10.22%",
+        "ajatite": "59.85%",
+        "vokarium": "29.93%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "ButtonOnStateValue / ButtonOffStateValue"
+        },
+        {
+          "name": "ButtonColor",
+          "description": "Sets the color of the button.",
+          "range": "0 = Red, 1 = Orange, 2 = Green, 3 = Blue, Anything else = Red"
+        },
+        {
+          "name": "ButtonEnableBlink",
+          "description": "When enabled the button will light up periodically.",
+          "range": "0 = No blinking, 1 = Blinking (Number sets the interval)"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Safety lid button (square)",
+      "size": "24 x 24 x 12 cm",
+      "mass": 22.6,
+      "volume": 2.27,
+      "corrosionResistance": 480,
+      "composition": {
+        "bastium": "10.22%",
+        "ajatite": "59.85%",
+        "vokarium": "29.93%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "ButtonOnStateValue / ButtonOffStateValue"
+        },
+        {
+          "name": "ButtonColor",
+          "description": "Sets the color of the button.",
+          "range": "0 = Red, 1 = Orange, 2 = Green, 3 = Blue, Anything else = Red"
+        },
+        {
+          "name": "ButtonEnableBlink",
+          "description": "When enabled the button will light up periodically.",
+          "range": "0 = No blinking, 1 = Blinking (Number sets the interval)"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Warning light button 12×12",
+      "size": "24 x 24 x 12 cm",
+      "mass": 4.28,
+      "volume": 0.43,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ButtonState",
+          "description": "The name of the field of which value the button modifies.",
+          "range": "0/1"
+        },
+        {
+          "name": "ButtonColor",
+          "description": "Sets the color of the button.",
+          "range": "0 = Red, 1 = Orange, 2 = Green, 3 = Blue, Anything else = Red"
+        },
+        {
+          "name": "ButtonEnableBlink",
+          "description": "When enabled the button will light up periodically.",
+          "range": "0 = No blinking, 1 = Blinking (Number sets the interval)"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "instructions": [
+      "Set the 'ButtonState' field name to match the device field you want to control.",
+      "Set the On- and Off-state values.",
+      "Pressing the button changes its state depending on 'ButtonStyle' -field value.",
+      "Buttons with the 'ButtonColor' field can have a different button color depending on the value of this field."
+    ]
+  }
+}

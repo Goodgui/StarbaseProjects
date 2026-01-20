@@ -1,0 +1,111 @@
+
+{
+  "title": "Modular Displays",
+  "summary": "Modular displays are most commonly used in spaceship cockpits as information screens and they are considered vital for easy ship management. Progress bars are generally configured to show progress from 0 to 100, whereas text panels are generally used to show text. They can however be used to display whatever information needed.",
+  "tiers": [
+    {
+      "name": "Progress bar 12 x 24",
+      "size": "24 x 12 x 3 cm",
+      "mass": 5.77,
+      "volume": 0.58,
+      "corrosionResistance": 509,
+      "composition": {
+        "bastium": "15.29%",
+        "ajatite": "14.94%",
+        "vokarium": "59.9%",
+        "nhurgite": "9.87%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "PanelValue",
+          "description": "The value to display on the progress bar",
+          "range": ""
+        },
+        {
+          "name": "PanelMinValue",
+          "description": "The value at or below which the progress bar will appear empty",
+          "range": "0"
+        },
+        {
+          "name": "PaneMaxValue",
+          "description": "The range at or over which the progress bar will appear full(PanelMaxValue-PanelMinValue=TrueMaxValue)",
+          "range": "100"
+        },
+        {
+          "name": "PanelVariableResolution",
+          "description": "The smallest increment the number and progress bar will reflect, written out as a power of 10 (i.e. 0.01 will display two decimal places)",
+          "range": "1"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Progress bar 24 x 48",
+      "size": "48 x 24 x 3 cm",
+      "mass": 30.25,
+      "volume": 3.04,
+      "corrosionResistance": 510,
+      "composition": {
+        "bastium": "15.05%",
+        "ajatite": "14.98%",
+        "vokarium": "59.99%",
+        "nhurgite": "9.99%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "PanelValue",
+          "description": "The value to display on the progress bar",
+          "range": ""
+        },
+        {
+          "name": "PanelMinValue",
+          "description": "The value at or below which the progress bar will appear empty",
+          "range": "0"
+        },
+        {
+          "name": "PaneMaxValue",
+          "description": "The range at or over which the progress bar will appear full(PanelMaxValue-PanelMinValue=TrueMaxValue)",
+          "range": "100"
+        },
+        {
+          "name": "PanelVariableResolution",
+          "description": "The smallest increment the number and progress bar will reflect, written out as a power of 10 (i.e. 0.01 will display two decimal places)",
+          "range": "1"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Text panel 24 x 24",
+      "size": "24 x 24 x 3 cm",
+      "mass": 14.5,
+      "volume": 1.46,
+      "corrosionResistance": 540,
+      "composition": {
+        "bastium": "10%",
+        "ajatite": "65%",
+        "vokarium": "10%",
+        "nhurgite": "14.99%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "PanelValue",
+          "description": "The value to display on the text panel",
+          "range": ""
+        },
+        {
+          "name": "PanelVariableResolution",
+          "description": "The smallest increment the number and text panel will reflect, written out as a power of 10 (i.e. 0.01 will display two decimal places)",
+          "range": "1"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "basic_information": "All modular displays need to be connected to a data network and a power source in order for them to work. Modular displays are designed for displaying information. The displayable content is set to the 'PanelValue' field. They can be connected to the panel base directly or via another modular device by snapping them together. Modular devices are: Displays, hybrid buttons and the audio signal device mark 1. YOLOL can be used to display information, but it is not necessary."
+  }
+}

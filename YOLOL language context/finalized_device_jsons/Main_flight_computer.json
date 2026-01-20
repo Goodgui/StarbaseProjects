@@ -1,0 +1,39 @@
+
+{
+  "title": "Main flight computer",
+  "summary": "The Main flight computer combines information from one or more flight control units and sends the necessary data to each thruster connected to it. Due to this, it is possible to use several FCUs on a single ship. However, it is recommended to use only one FCU per MFC, meaning that if 2 MFCs are used, they would each need their own FCU, with the IO fields renamed to prevent crosstalk (will cause significant issues if present). Main flight computers are placed in the same network as flight control units and thrusters. Main flight computers require electricity in order for them to work, but do not actually consume any power.",
+  "tiers": [
+    {
+      "name": "Main flight computer",
+      "size": "96 x 48 x 48 cm",
+      "mass": 2017.96,
+      "volume": 202.81,
+      "corrosionResistance": 470,
+      "composition": {
+        "ajatite": "15%",
+        "bastium": "15%",
+        "vokarium": "70%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "FcuMfcIO1",
+          "description": "For connecting an FCU to the MFC",
+          "range": "-"
+        },
+        {
+          "name": "FcuMfcIO2",
+          "description": "",
+          "range": "-"
+        },
+        {
+          "name": "ThrusterPowerLevel01 - 50",
+          "description": "50 fields for connecting thrusters to the MFC. These field names are set for the ships thrusters.",
+          "range": "-"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

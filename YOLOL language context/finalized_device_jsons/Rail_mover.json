@@ -1,0 +1,66 @@
+
+{
+  "title": "Rail Mover",
+  "summary": "Three different rail mover entities exist: basic, turntable, and jointed for machinery. Rails can be used to create anything that moves on rails, like elevators, gun turrets, and factory lines. The primary use for rails however is automation.",
+  "tiers": [
+    {
+      "name": "Base",
+      "size": "72 x 72 x 36 cm",
+      "mass": 344,
+      "volume": 34.57,
+      "corrosionResistance": 400,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "speed",
+          "description": "Target velocity of the rail mover in m/s",
+          "range": ""
+        },
+        {
+          "name": "RailMoverTriggerValue",
+          "description": "If we cross a rail trigger that is configured to emit values read from the mover, it reads from this field.",
+          "range": ""
+        }
+      ],
+      "other": {
+        "electricIn": "5 e/s",
+        "sockets": 2,
+        "deviceInterfaces": 1
+      }
+    },
+    {
+      "name": "Turntable",
+      "size": "72 x 72 x 36 cm",
+      "mass": 392,
+      "volume": 39.42,
+      "corrosionResistance": 400,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "speed",
+          "description": "Target velocity of the rail mover in m/s",
+          "range": ""
+        },
+        {
+          "name": "RailMoverTriggerValue",
+          "description": "If we cross a rail trigger that is configured to emit values read from the mover, it reads from this field.",
+          "range": ""
+        }
+      ],
+      "other": {
+        "electricIn": "5 e/s",
+        "sockets": 2,
+        "deviceInterfaces": 1
+      }
+    }
+  ],
+  "other": {
+    "description": "The mover is the device which is located on the rail and performs the actual locomotion of other devices on top of it. Rail movers are controlled by using a YOLOL variable; by default, the \"speed\" variable. A mover will automatically connect to any rail it is on, and can only move along the rails. Anything connected to the sockets or plugs of a mover will also be on the same network as the mover. This means that devices properly connected through a mover can be YOLOL-controlled from the same network as the mover. Rail movers will move in the direction of the arrow on the mover. In the case of a negative speed, rail movers will move in the opposite direction of the arrow."
+  }
+}

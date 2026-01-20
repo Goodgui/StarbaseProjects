@@ -1,0 +1,20 @@
+IF:ap0>10 OR :ap0<0 OR :rst1==0 THEN:p1=0end :p1=:ap0+1 :ap0=0 goto:p1
+IF:ap1>10 OR :ap1<0 OR :rst1==0 THEN:p1=0end :p1=:ap1+1 :ap1=1 goto:p1
+IF:ap2>10 OR :ap2<0 OR :rst1==0 THEN:p1=0end :p1=:ap2+1 :ap2=2 goto:p1
+IF:ap3>10 OR :ap3<0 OR :rst1==0 THEN:p1=0end :p1=:ap3+1 :ap3=3 goto:p1
+IF:ap4>10 OR :ap4<0 OR :rst1==0 THEN:p1=0end :p1=:ap4+1 :ap4=4 goto:p1
+IF:ap5>10 OR :ap5<0 OR :rst1==0 THEN:p1=0end :p1=:ap5+1 :ap5=5 goto:p1
+IF:ap6>10 OR :ap6<0 OR :rst1==0 THEN:p1=0end :p1=:ap6+1 :ap6=6 goto:p1
+IF:ap7>10 OR :ap7<0 OR :rst1==0 THEN:p1=0end :p1=:ap7+1 :ap7=7 goto:p1
+IF:ap8>10 OR :ap8<0 OR :rst1==0 THEN:p1=0end :p1=:ap8+1 :ap8=8 goto:p1
+IF:ap9>10 OR :ap9<0 OR :rst1==0 THEN:p1=0end :p1=:ap9+1 :ap9=9 goto:p1
+
+
+
+
+
+
+
+
+
+:ap0=0 :p1=0 goto1

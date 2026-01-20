@@ -1,0 +1,75 @@
+
+{
+    "title": "Ship Transponder",
+    "summary": "Ship transponders broadcast a location tag on the heads-up display of endoskeletons in their proximity. They are used to locate ships from up to 100 kilometers away, though it is worth noting that all users can see these signals, be they friend or foe. Only one transponder can be placed on a ship at any given time.",
+    "tiers": [
+        {
+            "name": "Ship Transponder",
+            "size": "48 x 48 x 24 cm",
+            "mass": 768.45,
+            "volume": 51.23,
+            "corrosionResistance": 380,
+            "composition": {
+                "ajatite": "15%",
+                "charodium": "40%",
+                "vokarium": "45%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "transponderActive",
+                    "description": "On/off",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "transponderOwner",
+                    "description": "Owner of transponder/ship. Filled at creation",
+                    "range": "string"
+                },
+                {
+                    "name": "transponderShipName",
+                    "description": "Name of ship that transponder is tied to. Filled at creation",
+                    "range": "string"
+                },
+                {
+                    "name": "insideSafezone",
+                    "description": "Is the transponder inside a safezone?",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "playerDamage",
+                    "description": "Can this ship currently be damaged by players?",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "shipDamage",
+                    "description": "Can this ship currently be damaged by other ships?",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "collisionDamage",
+                    "description": "Can this ship currently be damaged by collisions?",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "stationsAllowed",
+                    "description": "Can a new station be constructed in the current area?",
+                    "range": "0 - 1"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "instructions": [
+            "You can place the Ship Transponder to your spaceship in the Spaceship Designer; note that you can only attach one transponder per spaceship.",
+            "When you buy your ship from the Spaceship Designer, the ownership information will be saved to the Ship Transponder.",
+            "The Ship Transponder will always broadcast this ownership information, regardless of which ship the transponder is attached to.",
+            "The Ship Transponders will only broadcast their signal if they are attached to a spaceship.",
+            "If you attach multiple transponders to a spaceship, only one of them works and will cause the ship to completely shut down until the extra transponder(s) are removed. This opens up some potentially useful strategies to gain an edge in PvP.",
+            "You can use the Universal Tool to set the transponder broadcasting on and off.",
+            "The transponder broadcast range is 100 km, however, you can adjust your reception range from Settings.",
+            "From the Settings, you can choose which transponder signals you are receiving, and how many."
+        ]
+    }
+}

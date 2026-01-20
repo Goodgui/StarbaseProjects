@@ -1,0 +1,27 @@
+
+{
+  "title": "Resource Grid Utility Box",
+  "summary": "The resource grid utility box is a device used to connect ordinary devices to a station's power network.",
+  "tiers": [
+    {
+      "name": "Utility Box",
+      "size": "216 x 96 x 216 cm",
+      "mass": 37314.7,
+      "volume": 4141.48,
+      "corrosionResistance": 511,
+      "composition": {
+        "aegisium": "18%",
+        "ajatite": "15%",
+        "bastium": "21%",
+        "valkite": "22%",
+        "vokarium": "24%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "sockets": 10
+      }
+    }
+  ],
+  "other": {}
+}

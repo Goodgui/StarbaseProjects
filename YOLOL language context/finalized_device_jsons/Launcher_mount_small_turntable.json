@@ -1,0 +1,26 @@
+
+{
+  "title": "Fixed Mount for Turntable Launcher",
+  "summary": "A fixed mount for a small turntable. While not as mobile as a turntable and a cradle, these devices allow a full range of motion about the Y-axis when mounted to a turntable, and can fit a single torpedo launcher or missile launcher.",
+  "tiers": [
+    {
+      "name": "Fixed Mount for Turntable Launcher",
+      "size": "96 x 96 x 36 cm",
+      "mass": 1232.6,
+      "volume": 123.88,
+      "corrosionResistance": 390,
+      "composition": {
+        "ajatite": "20%",
+        "bastium": "55%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "modInterfaces": 1,
+        "deviceInterfaces": 1
+      }
+    }
+  ],
+  "other": {}
+}

@@ -1,0 +1,23 @@
+
+{
+    "title": "Exorium Tank End Cover",
+    "summary": "End cover for exorium tank. 2 end covers, together with 2 body halves, complete the shell around the tank. Includes connection point to link with other large generator parts or large module connector.",
+    "tiers": [
+        {
+            "name": "Exorium Tank End Cover Tier 1",
+            "size": "504 x 504 x 108 cm",
+            "mass": 24687.87,
+            "volume": 2811.83,
+            "corrosionResistance": 560,
+            "composition": {
+                "ymrium": "45%",
+                "aegisium": "45%",
+                "kutonium": "10%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

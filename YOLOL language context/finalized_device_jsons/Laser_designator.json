@@ -1,0 +1,25 @@
+
+{
+    "title": "Laser Designator",
+    "summary": "The laser designator is a device that projects a beam where the user points it. Torpedoes can then detect the beam and home in on it via the use of YOLOL. Maximum range is 1km (tested 2021.09.02) same as the Rangefinder.",
+    "tiers": [
+        {
+            "name": "Laser Designator Tier 1",
+            "size": "60 x 36 x 36 cm",
+            "mass": 500.8,
+            "volume": 50.33,
+            "corrosionResistance": 720,
+            "composition": {
+                "arkanium": "20%",
+                "bastium": "15%",
+                "corazium": "15%",
+                "surtrite": "40%",
+                "vokarium": "10%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

@@ -1,0 +1,31 @@
+
+{
+    "title": "Fast Travel Gate Core Center",
+    "summary": "The fast travel gate core center is one of the seven components of a properly assembled fast travel gate core. Just one is required for the device, and it is sandwiched between the inner bodies of the device.",
+    "tiers": [
+        {
+            "name": "Fast Travel Gate Core Center Tier 1",
+            "size": "84 x 228 x 228 cm",
+            "mass": 14297.9,
+            "volume": 1436.98,
+            "corrosionResistance": 464,
+            "composition": {
+                "arkanium": "22%",
+                "bastium": "15%",
+                "charodium": "30%",
+                "exorium": "18%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "TravelCoreAssembled",
+                    "description": "Indicates the readiness of the warp gate core",
+                    "range": "0 - 1"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

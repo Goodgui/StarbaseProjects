@@ -1,0 +1,83 @@
+
+{
+  "title": "Memory Chip",
+  "summary": "Contains non-functional device fields that enable a user to share data between YOLOL chips. They can also be used to translate device field names.",
+  "tiers": [
+    {
+      "name": "Memory Chip",
+      "size": "42 x 28 x 3 cm",
+      "mass": 21.16,
+      "volume": 2.46,
+      "corrosionResistance": 485,
+      "composition": {
+        "ajatite": "60%",
+        "bastium": "15%",
+        "exorium": "15%",
+        "vokarium": "10%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ChipField1",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField2",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField3",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField4",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField5",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField6",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField7",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField8",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField9",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "ChipField10",
+          "description": "",
+          "range": ""
+        }
+      ],
+      "other": {
+        "Basic information": [
+          "Core part in any integrated system of multiple YOLOL chips",
+          "Serves as a physically transportable data storage medium",
+          "Same size and connectivity as YOLOL Chip",
+          "While similar in size and shape, it is visually easy to differentiate from a full chip",
+          "Holds 10 device fields"
+        ]
+      }
+    }
+  ],
+  "other": {}
+}

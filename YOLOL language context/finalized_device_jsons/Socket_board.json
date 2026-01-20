@@ -1,0 +1,31 @@
+
+{
+    "title": "Socket Board",
+    "summary": "The socket board provides an access panel to connect generators to the electricity and data network (cables).\n\nNote that one socket board per 100 tier 1/2 generator units (or 80 tier 3 generator units) is required, if cables are connected via a cube heat sink a socket board is still required to export power.",
+    "tiers": [
+        {
+            "name": "Socket Board",
+            "size": "96 x 96 x 48 cm",
+            "mass": 750.93,
+            "volume": 75.47,
+            "corrosionResistance": 390,
+            "composition": {
+                "ajatite": "15%",
+                "bastium": "55%",
+                "vokarium": "30%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basic_usage": [
+            "Transforms Local Power into 'Power'.",
+            "Connects cables.",
+            "Distributes 'Power' to a data network.",
+            "Can distribute a maximum of 100,000 'Electricity' per second.",
+            "Doesn't get any benefits from enhancers."
+        ]
+    }
+}

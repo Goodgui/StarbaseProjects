@@ -1,0 +1,25 @@
+
+{
+    "title": "Exorium Processing Unit, End Cover",
+    "summary": "End cover for exorium processing unit. 2 end covers, together with 2 side structures, 2 top/bottom structures and 4 side covers, are required to complete the outer shell of the processing unit. Includes connection point to link with other large generator parts or large module connector.",
+    "tiers": [
+        {
+            "name": "Exorium Processing Unit, End Cover",
+            "size": "432 x 432 x 60 cm",
+            "mass": 32916,
+            "volume": 3749,
+            "corrosionResistance": 480,
+            "composition": {
+                "ymrium": "5%",
+                "lukium": "45%",
+                "charodium": "20%",
+                "kutonium": "15%",
+                "aegisium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

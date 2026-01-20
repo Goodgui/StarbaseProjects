@@ -1,0 +1,21 @@
+
+{
+  "title": "Large Module Connector Collar",
+  "summary": "Collar for Large Module Connector. Used to improve large module connector pass-through when surrounding modules with plate walls, for example.",
+  "tiers": [
+    {
+      "name": "Large Module Connector Collar",
+      "size": "120 x 120 x 12 cm",
+      "mass": 905.56,
+      "volume": 103.14,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

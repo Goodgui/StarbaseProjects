@@ -1,0 +1,20 @@
+:Warm=(:Warm>0)+:Mine g=:GeneratorUnitRate s=:StoredBatteryPower
+if(:mine<1)*:Warm thenin++ elsein=0 end:wcol=(g>20)+(g>90)
+:GeneratorUnitRateLimit=100-(s/100)+:Warm*100 goto4*(in>500)
+in=0 :warm=0 goto1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Version 1.1
+// Created by Goodgu 06/14/2024

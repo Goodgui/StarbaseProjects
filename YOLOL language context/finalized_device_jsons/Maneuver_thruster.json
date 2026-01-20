@@ -1,0 +1,90 @@
+
+{
+  "title": "Maneuver Thruster",
+  "summary": "Maneuver thrusters are a type of thruster used almost exclusively to provide attitude control to spaceships, allowing them to maneuver. Though they produce relatively little thrust, maneuver thrusters are simple devices with a low profile, which makes them attractive maneuvering options for smaller spacecraft.",
+  "tiers": [
+    {
+      "name": "Tier 1 maneuver thruster",
+      "size": "72 x 72 x 24 cm",
+      "mass": 460.2,
+      "volume": 46.16,
+      "corrosionResistance": 305,
+      "composition": {
+        "bastium": "30%",
+        "charodium": "45%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ThrusterState",
+          "description": "Requested output of the thruster",
+          "range": "0 - 10 000"
+        },
+        {
+          "name": "ThrusterCurrentThrust",
+          "description": "Current output of the thruster",
+          "range": "0 - 10 000"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Tier 2 maneuver thruster",
+      "size": "72 x 72 x 24 cm",
+      "mass": 446.4,
+      "volume": 46.16,
+      "corrosionResistance": 470,
+      "composition": {
+        "aegisium": "35%",
+        "ajatite": "8%",
+        "charodium": "45%",
+        "vokarium": "12%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ThrusterState",
+          "description": "Requested output of the thruster",
+          "range": "0 - 10 000"
+        },
+        {
+          "name": "ThrusterCurrentThrust",
+          "description": "Current output of the thruster",
+          "range": "0 - 10 000"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Tier 3 maneuver thruster",
+      "size": "72 x 72 x 24 cm",
+      "mass": 405.3,
+      "volume": 46.16,
+      "corrosionResistance": 295,
+      "composition": {
+        "chardoium": "25%",
+        "kutonium": "35%",
+        "vokarium": "15%",
+        "ymrium": "25%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ThrusterState",
+          "description": "Requested output of the thruster",
+          "range": "0 - 10 000"
+        },
+        {
+          "name": "ThrusterCurrentThrust",
+          "description": "Current output of the thruster",
+          "range": "0 - 10 000"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "description": "Unlike other thrusters, maneuver thrusters are single-piece designs, which greatly simplifies their usage. Each maneuver thruster can be addressed individually or as part of a larger group via their device fields, though not as readily as triangle thrusters can. Being cold-gas thrusters, maneuver thrusters are unique in that they have horrible efficiency, produce very little in terms of thrust trails, and have zero light emission while doing so. This can make them a useful option for designers attempting to minimize the visibility of their spacecraft but are not intended as the main drive for larger ships."
+  }
+}

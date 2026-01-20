@@ -1,0 +1,24 @@
+
+{
+  "title": "Fast Travel Gate Core Outer Body",
+  "summary": "The fast travel gate core outer body accounts for two of the seven components of a properly assembled fast travel gate core. Two are required for the device, mounted to the inner bodies of the device, which are in turn supported by the supports.",
+  "tiers": [
+    {
+      "name": "Fast Travel Gate Core Outer Body",
+      "size": "180 x 200 x 200 cm",
+      "mass": 26747.5,
+      "volume": 2766.03,
+      "corrosionResistance": 485,
+      "composition": {
+        "aegisium": "15%",
+        "arkanium": "5%",
+        "charodium": "25%",
+        "vokarium": "55%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

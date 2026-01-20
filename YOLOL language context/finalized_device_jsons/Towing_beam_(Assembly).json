@@ -1,0 +1,32 @@
+
+{
+  "title": "Towing Beam",
+  "summary": "",
+  "tiers": [
+    {
+      "name": "Towing Beam",
+      "size": "300 x 96 x 72 cm",
+      "mass": 7883.98,
+      "volume": 792.36,
+      "corrosionResistance": 400,
+      "composition": {},
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "Towing beam",
+          "description": "",
+          "range": ""
+        },
+        {
+          "name": "Utility tool capacitor",
+          "description": "",
+          "range": ""
+        }
+      ],
+      "other": {
+        "electricIn": "5 e/s per ton towed"
+      }
+    }
+  ],
+  "other": {}
+}

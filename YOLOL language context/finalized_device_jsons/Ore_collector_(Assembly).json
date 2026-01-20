@@ -1,0 +1,35 @@
+
+{
+    "title": "Ore collector",
+    "summary": "The ore collector functions as an industrial version of the backpack, vacuuming up small ore chunks, it is often used along with mining lasers.",
+    "tiers": [
+        {
+            "name": "Ore collector",
+            "size": "216 x 96 x 72 cm",
+            "mass": 6153,
+            "volume": 618.4,
+            "corrosionResistance": 370,
+            "composition": {},
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "energy_consumption": {
+                    "electricIn": "3,500 e/s",
+                    "power_equivalence": "At 1000 power the ore collector collects ore at the rate of 1 mining laser, at 6000 power it can keep up with 3.5 mining lasers."
+                },
+                "collection_area": "20 x 5 x 5 m",
+                "assembly_requirements": [
+                    "Utility Tool Body equipped with 2 Utility Tool & Rail Cannon Capacitors",
+                    "A weapon mount: Turret Cradle, Small Turntable Mount 2, or Fixed Weapon Mount 2",
+                    "Device Hardpoint connected to power and ship's network"
+                ]
+            }
+        }
+    ],
+    "other": {
+        "function_requirements": [
+            "Connected to modular ore cargo crates via pipe network"
+        ],
+        "inventory_management": "Right click and delete any ore to make room for the ore collector to collect more ore."
+    }
+}

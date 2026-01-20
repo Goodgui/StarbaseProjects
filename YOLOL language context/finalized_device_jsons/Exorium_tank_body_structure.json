@@ -1,0 +1,23 @@
+
+{
+    "title": "Exorium Tank Body Structure",
+    "summary": "One half of the circular outer shell for an exorium tank. 2 body structures, together with 2 end covers and 2 side structures, form the outer shell of exorium tank.",
+    "tiers": [
+        {
+            "name": "",
+            "size": "576 x 288 x 396 cm",
+            "mass": 32755.99,
+            "volume": 3730.75,
+            "corrosionResistance": 678,
+            "composition": {
+                "ymrium": "4.56%",
+                "aegisium": "78.09%",
+                "kutonium": "17.35%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

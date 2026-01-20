@@ -1,0 +1,66 @@
+
+{
+  "title": "Transmitter device",
+  "summary": "A radio transmitter is a device that exists only on developer stations. Its signals are detectable using navigation receivers and are used in community navigation systems. Radio transmitters can currently not be built by players, and all existing ones are developer provided.",
+  "tiers": [
+    {
+      "name": "Radio Transmitter",
+      "size": null,
+      "mass": null,
+      "volume": null,
+      "corrosionResistance": null,
+      "composition": {},
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "TransmitMessage",
+          "description": "Message being sent",
+          "range": ""
+        },
+        {
+          "name": "TransmitRange",
+          "description": "Range where the message can be received",
+          "range": "1000000"
+        },
+        {
+          "name": "Frequency",
+          "description": "The frequency channel the transmitter will send signals to.",
+          "range": "1"
+        }
+      ],
+      "other": {
+        "known_station_transmitters": [
+          {
+            "station_name": "North Transmitter Station",
+            "message": "origin_north"
+          },
+          {
+            "station_name": "East Transmitter Station",
+            "message": "origin_east"
+          },
+          {
+            "station_name": "South Transmitter Station",
+            "message": "origin_south"
+          },
+          {
+            "station_name": "West Transmitter Station",
+            "message": "origin_west"
+          },
+          {
+            "station_name": "Gate Transmitter Station",
+            "message": "origin_gate"
+          }
+        ],
+        "basic_information": [
+          "Transmitters have limited range, with a maximum range of 1000000, or 1000km.",
+          "Sends a message to any receiver that is within the correct range.",
+          "Does not transmit power, requiring receivers to have their own power sources."
+        ],
+        "broadcast": {
+          "frequency": "1"
+        }
+      }
+    }
+  ],
+  "other": {}
+}

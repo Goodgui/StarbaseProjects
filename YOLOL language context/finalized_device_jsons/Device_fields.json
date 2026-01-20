@@ -1,0 +1,7 @@
+
+{
+  "title": "Device Fields",
+  "summary": "Device fields are used to control and read the status of devices connected to a data network. They can be read or set by the Universal tool, YOLOL Chip, or by other devices on the same network.",
+  "tiers": [],
+  "other": {}
+}

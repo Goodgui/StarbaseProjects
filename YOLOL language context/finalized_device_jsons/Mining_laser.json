@@ -1,0 +1,36 @@
+
+{
+  "title": "Mining Laser",
+  "summary": "The mining laser is a device that projects a strong laser within a short range before it. This laser is capable of pulverizing asteroids and other materials, which can then be collected with the ore collector, making for an expedient method of mining.",
+  "tiers": [
+    {
+      "name": "",
+      "size": "132 x 48 x 48 cm",
+      "mass": 2155,
+      "volume": 222.9,
+      "corrosionResistance": 467,
+      "composition": {
+        "aegisium": "15%",
+        "arkanium": "10%",
+        "charodium": "42%",
+        "exorium": "18%",
+        "vokarium": "15%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "MiningLaserOn",
+          "description": "Mining laser turns off when this is set to 0 and on when set to anything else",
+          "range": "0 - 1"
+        },
+        {
+          "name": "MiningLaserBeamLength",
+          "description": "The length of the beam. Measured in meters.",
+          "range": "0 - 20"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

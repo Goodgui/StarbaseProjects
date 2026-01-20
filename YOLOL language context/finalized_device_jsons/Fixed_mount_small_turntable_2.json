@@ -1,0 +1,21 @@
+
+{
+  "title": "Small turntable mount 2",
+  "summary": "A fixed mount for a small turntable. While not as mobile as a turntable and a cradle, these devices allow a full range of motion about the Y-axis when mounted to a turntable, and can fit two devices onto them.",
+  "tiers": [
+    {
+      "name": "Small turntable mount 2",
+      "size": "96 x 96 x 84 cm",
+      "mass": 1197.8,
+      "volume": 120.38,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

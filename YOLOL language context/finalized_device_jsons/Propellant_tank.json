@@ -1,0 +1,138 @@
+
+{
+  "title": "Propellant Tanks",
+  "summary": "Propellant tanks are the vessels used to store propellant, which thrusters use to produce force. They come in a variety of sizes, and are constructed of the propellant tank and two structural supports, which also provide socket access to the propellant tank itself. These support pieces also have one modular device interface per piece, and the propellant tank can also convey other resources if the tank is placed in-line with a pipe network. Multiple propellant tanks will automatically balance the propellant in the network between tanks, and as such in-space refueling by taking out the propellant tank is not recommended. Rather a portable custom propellant tank item (resource bridge, hardpoint piped to one support frame, and a propellant tank) is often used to quickly refuel.",
+  "tiers": [
+    {
+      "name": "Small Hydrogen Propellant Tank",
+      "size": "96 x 96 x 144 cm",
+      "mass": 4638,
+      "volume": 466.1,
+      "corrosionResistance": {
+        "tank": 360,
+        "supports": 380
+      },
+      "composition": {
+        "tank": {
+          "bastium": "70%",
+          "vokarium": "30%"
+        },
+        "supports": {
+          "ajatite": "10%",
+          "bastium": "60%",
+          "vokarium": "30%"
+        }
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "IsOpenId",
+          "description": "Input/output field for closing/opening connectors.",
+          "range": "0 - 1"
+        },
+        {
+          "name": "FlowId",
+          "description": "Output field for resource amounts flowing through the network.",
+          "range": ""
+        },
+        {
+          "name": "GasNetworkStoredResource",
+          "description": "Amount of propellant currently available in all connected containers.",
+          "range": "0 - GasNetworkMaxResource"
+        },
+        {
+          "name": "GasNetworkMaxResource",
+          "description": "Maximum amount of propellant that can be stored in all connected containers.",
+          "range": ""
+        },
+        {
+          "name": "GasContainerStoredResource",
+          "description": "Amount of propellant currently available in this container.",
+          "range": "0 - GasContainerMaxResource"
+        },
+        {
+          "name": "GasContainerMaxResource",
+          "description": "Maximum amount of propellant that can be stored in this container.",
+          "range": ""
+        }
+      ],
+      "other": {
+        "propellantCapacity": 1000000,
+        "propellantIn": "50000 per second",
+        "propellantOut": "50000 per second",
+        "Composition (Refill)": {
+          "ice": "1000KV"
+        }
+      }
+    },
+    {
+      "name": "Medium Hydrogen Propellant Tank",
+      "size": "144 x 144 x 192 cm",
+      "mass": 11090,
+      "volume": 1125.7,
+      "corrosionResistance": {
+        "tank": 710,
+        "supports": 380
+      },
+      "composition": {
+        "tank": {
+          "aegisium": "70%",
+          "vokarium": "30%"
+        },
+        "supports": {
+          "ajatite": "10%",
+          "bastium": "60%",
+          "vokarium": "30%"
+        }
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "propellantCapacity": 4000000,
+        "propellantIn": "50000 per second",
+        "propellantOut": "50000 per second",
+        "Composition (Refill)": {
+          "ice": "4000KV"
+        }
+      }
+    },
+    {
+      "name": "Large Hydrogen Propellant Tank",
+      "size": "192 x 192 x 288 cm",
+      "mass": 24413,
+      "volume": 2502,
+      "corrosionResistance": {
+        "tank": 710,
+        "supports": 380
+      },
+      "composition": {
+        "tank": {
+          "aegisium": "70%",
+          "vokarium": "30%"
+        },
+        "supports": {
+          "ajatite": "10%",
+          "bastium": "60%",
+          "vokarium": "30%"
+        }
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "propellantCapacity": 12000000,
+        "propellantIn": "50000 per second",
+        "propellantOut": "50000 per second",
+        "Composition (Refill)": {
+          "ice": "12000KV"
+        }
+      }
+    }
+  ],
+  "other": {
+    "maintenance": "Propellant tanks do not usually require regular maintenance.",
+    "placement": "They are placed in a ship with either one or two support pieces, connected to the ship's thrusters with a pipe tool, and replaced when empty or refueled at a station.",
+    "capacity": "The small, medium and large tanks hold 1, 4, and 9 million units of propellant respectively.",
+    "dataDisplay": "To display data to the ship's data network, a cable must be attached as well.",
+    "explosionRisk": "Propellant tanks with propellant inside explode when damaged."
+  }
+}

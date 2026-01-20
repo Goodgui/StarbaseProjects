@@ -1,0 +1,53 @@
+
+{
+    "title": "Range Finder",
+    "summary": "The range finder is a laser pointer that reports the distance to the object it hits. If the range finder does not hit anything, it reports the search distance. The finder can be used on endoskeletons and other objects such as asteroids and ships.",
+    "tiers": [
+        {
+            "name": "Range Finder",
+            "size": "72 x 72 x 6 cm",
+            "mass": 282.08,
+            "volume": 28.35,
+            "corrosionResistance": 430,
+            "composition": {
+                "ajatite": "15%",
+                "bastium": "35%",
+                "vokarium": "50%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "RangeFinderOnState",
+                    "description": "Whether the range finder should try to be on. 0 is off, everything else is on.",
+                    "range": ""
+                },
+                {
+                    "name": "RangeFinderSearchLength",
+                    "description": "The maximum distance to check for hits, up to the device's maximum. Measured in meters.",
+                    "range": "0 - 1000"
+                },
+                {
+                    "name": "RangeFinderDistance",
+                    "description": "The output field which reports the distance the laser goes. Measured in meters. Accuracy is 1mm.",
+                    "range": ""
+                }
+            ],
+            "other": {
+                "power_consumption": "1 electricity per second"
+            }
+        }
+    ],
+    "other": {
+        "range_finders_usage": [
+            "Trigger changes when the detected range changes.",
+            "Create balance systems for space ships by comparing ranges on the opposite sides of a ship.",
+            "Hover ship elevation control by comparing an elevation level to a range finder.",
+            "Asteroid AutoAvoidance, which detects where an asteroid is located within the rangefinder array and uses simple YOLOL scripts to maneuver the ship out of the path of the asteroid to prevent a collision. These scripts have to be optimized for response time."
+        ],
+        "installation_instructions": [
+            "Range finders are bolted to a hardpoint.",
+            "Requires a power source, such as the generator via cable or ducts.",
+            "Once installed, the measured range can be found from the RangeFinderDistance device field (in meters). It is important to note that the RangeFinderDistance will show the maximum range (which is the beam length set in RangeFinderSearchLength) if the beam doesn't collide with anything in front of it."
+        ]
+    }
+}

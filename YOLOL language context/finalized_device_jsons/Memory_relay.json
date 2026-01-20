@@ -1,0 +1,36 @@
+
+{
+  "title": "Memory Relay",
+  "summary": "The memory relay is a device used to transfer data fields from one memory chip to another, allowing for device fields to be linked with different field names. Memory relays separate sub-networks allowing for one-way broadcasting of variable changes, enabling the creation of modular YOLOL systems.",
+  "tiers": [
+    {
+      "name": "Memory Relay",
+      "size": "48 x 24 x 48 cm",
+      "mass": 409.84,
+      "volume": 41.19,
+      "corrosionResistance": 410,
+      "composition": {
+        "bastium": "45%",
+        "ajatite": "20%",
+        "vokarium": "35%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "IsMasterEnabled",
+          "description": "On / Off, left side",
+          "range": "0 / 1"
+        },
+        {
+          "name": "IsEnabled",
+          "description": "On / Off, right side",
+          "range": "0 / 1"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "description": "Memory Relays are connected to two separate data networks via cable sockets located at both ends of the device, or via a connection to a modular device rack. Facing the device's 'front' (where the memory chips are inserted): The left side of the relay acts as the 'input' connection. The right side of the relay acts as the 'output' connection. When the relay is powered, changes made to device fields on the input chip will propagate to the corresponding device field on the output chip. Data which occupies a device field on the left side of the relay will be propagated to the device field with a matching index on the right side of the relay. For example: The data in device field #3 on the input (left) chip will be automatically propagated to device field #3 on the output (right) chip. However, both sides of the relay must be enabled for the data to propagate: Disabling either side will prevent this transfer. Values between networks are not automatically synchronized. This means that connected networks may contain different values for similarly named device fields. Power is not shared between the two sides of the Memory relay. To connect power to both sides, you can connect the two sockets by cable if you e.g. only want to translate variables to a different name or use with a network relay if you want to transmit data to isolated networks. The memory relay has two distinct sub-components which have unique device fields, as the left and right side of the device. These device fields can only be accessed by interacting with the appropriate sub-component."
+  }
+}

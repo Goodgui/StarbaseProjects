@@ -1,0 +1,7 @@
+
+{
+  "title": "Mounted Weapons",
+  "summary": "Mounted weapons are attached to spaceships or space stations via a hardpoint and a fixed or turntable mount. They typically receive power from the network via their mount, which is converted into local energy within the weapon's body, though missiles and torpedoes do not actively draw electricity to fire their payloads. The available weapons are the autocannon, laser cannon, plasma thrower, rail cannon, missile, and torpedo.",
+  "tiers": [],
+  "other": {}
+}

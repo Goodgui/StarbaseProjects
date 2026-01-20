@@ -1,0 +1,23 @@
+
+{
+  "title": "Cargo-lock Controller",
+  "summary": "Cargo-lock controllers are devices used solely to power and control a cargo-lock frame. They can be snapped to any external point of the frame in order to transfer power to the frame from their sockets. They also have two modular interfaces on their face for placing buttons, which are frequently used to activate and deactivate the cargo-lock frame.",
+  "tiers": [
+    {
+      "name": "Cargo-lock Controller",
+      "size": "72 x 24 x 24 cm",
+      "mass": 233.83,
+      "volume": 23.50,
+      "corrosionResistance": 390,
+      "composition": {
+        "ajatite": "15%",
+        "bastium": "55%",
+        "vokarium": "30%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

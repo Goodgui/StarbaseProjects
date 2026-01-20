@@ -1,0 +1,27 @@
+
+{
+    "title": "Triangle thruster combustion chamber",
+    "summary": "The triangle thruster combustion chamber is a device that burns propellant to produce thrust force.",
+    "tiers": [
+        {
+            "name": "Tier 1 combustion chamber",
+            "size": "96 x 96 x 96 cm",
+            "mass": 5769.0,
+            "volume": 384.60,
+            "corrosionResistance": 295,
+            "composition": {
+                "bastium": "35%",
+                "charodium": "45%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "primaryMaterial": "Bastium",
+                "modInterfaces": 3,
+                "deviceInterfaces": 1
+            }
+        }
+    ],
+    "other": {}
+}

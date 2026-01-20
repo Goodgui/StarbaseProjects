@@ -1,0 +1,67 @@
+
+{
+    "title": "Plasma Thruster",
+    "summary": "Plasma thrusters are a type of thruster that boast both the strongest thrust output and the highest price of all available thruster types. They are uniquely modular, allowing designers to place additional superconducting rings to increase the total thrust output.",
+    "tiers": [
+        {
+            "name": "Plasma Thruster Base",
+            "size": "972 x 576 x 576 cm",
+            "mass": 687479.93,
+            "volume": 73448.71,
+            "corrosionResistance": 230,
+            "composition": {
+                "Kutonium": "100%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ThrusterState",
+                    "description": "Requested output of the thruster",
+                    "range": "0 - 10 000"
+                },
+                {
+                    "name": "ThrusterCurrentThrust",
+                    "description": "Current output of the thruster",
+                    "range": "0 - 10 000"
+                },
+                {
+                    "name": "isActive",
+                    "description": "Active state of the thruster",
+                    "range": "0 / 1"
+                },
+                {
+                    "name": "chargeLevel",
+                    "description": "Current charge level of the thruster",
+                    "range": "0 - 1"
+                }
+            ],
+            "other": {
+                "components": {
+                    "thruster core": 1,
+                    "thruster engines": 4,
+                    "thruster frames": 4,
+                    "capacitor structs": 2,
+                    "capacitors": 4,
+                    "nozzle collars": 2,
+                    "nozzles": 2,
+                    "superconductor ring structs": "At least 4"
+                },
+                "thrust": "4,000,000 + 7,000,000 per ring",
+                "electricIn": "913.3 + 880 per ring e/s",
+                "propellantIn": "248 + 386 per ring p/s",
+                "additionalInfo": [
+                    "Plasma thrusters charge when their 'IsActive' field is set to 1 and lose charge if it is set to 0.",
+                    "A plasma thruster has to be fully charged in order to produce thrust.",
+                    "Once the plasma thruster is fully charged it will begin to warm up, which will take 60 seconds.",
+                    "While warming up the thrust will increase slowly, until reaching double its non-warmed up thrust power.",
+                    "While charged, but not producing thrust the plasma thruster will use 913.3 eps.",
+                    "At maximum thrust the plasma thruster will use 913.3 eps + 880 eps per superconductor ring.",
+                    "At maximum thrust the plasma thruster will use 248 pps + 386 pps per superconductor ring."
+                ]
+            }
+        }
+    ],
+    "other": {
+        "idealUsage": "This makes them ideal for very large ships such as cruisers, haulers, and miners, but less so for ships that frequently accelerate and decelerate."
+    }
+}

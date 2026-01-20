@@ -1,0 +1,29 @@
+
+{
+    "title": "Rail Relay",
+    "summary": "A rail relay is used to divide a rail network into separate sections with separate sub-networks to enable the creation of modular rail systems. They function similarly to network relays.",
+    "tiers": [
+        {
+            "name": "Rail Relay",
+            "size": "24 x 24 x 96 cm",
+            "mass": 412.72,
+            "volume": 41.58,
+            "corrosionResistance": 400,
+            "composition": {
+                "bastium": "100%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "IsEnabled",
+                    "description": "On/Off",
+                    "range": "0/1"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basic_information": "Rail relays connect to a rail network like any other rail piece, but only transmits data in one direction. One end of the relay acts as the \"input\" connection and the other end acts as the \"output\" connection. When the relay is powered, changes made to device fields connected to the input propagate will apply to all similarly named device fields that are connected to relay output."
+    }
+}

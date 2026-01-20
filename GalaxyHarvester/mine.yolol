@@ -1,0 +1,20 @@
+if :mine then :Pmod=1 :Warm=1 :laser=1 goto2 end goto1
+if :mine then :laser=:mine*(:storedBatteryPower>500) goto2 end
+:pmod=0 :laser=0 goto1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Version 1.1
+// Created by Goodgu 07/03/2024

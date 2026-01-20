@@ -1,0 +1,60 @@
+
+{
+  "title": "Material Point Scanner",
+  "summary": "The material point scanner is a device that can output the composition of an object placed before it.",
+  "tiers": [
+    {
+      "name": "",
+      "size": "108 x 48 x 48 cm",
+      "mass": 1569.6,
+      "volume": 223.2,
+      "corrosionResistance": 605,
+      "composition": {
+        "aegisium": "35%",
+        "arkanium": "22%",
+        "kutonium": "22%",
+        "vokarium": "21%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "Active",
+          "description": "The scanner turns off when this is set to 0 and on when set to anything else",
+          "range": "0 - 1"
+        },
+        {
+          "name": "Index",
+          "description": "The current material to provide information for. Starting at 0",
+          "range": "0 -"
+        },
+        {
+          "name": "ScanResults",
+          "description": "The number of different materials the object contains",
+          "range": "0 -"
+        },
+        {
+          "name": "Material",
+          "description": "The material of the current 'Index' i.e. 'Ukonium'",
+          "range": "String"
+        },
+        {
+          "name": "Volume",
+          "description": "The Volume of the current 'Index' i.e. 272",
+          "range": "0 -"
+        },
+        {
+          "name": "Scan",
+          "description": "Must be set to 1 to initiate a scan, auto-resets to 0 once scan is complete",
+          "range": "0 - 1"
+        },
+        {
+          "name": "Reset",
+          "description": "Resets the stored scan result",
+          "range": "0 - 1"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

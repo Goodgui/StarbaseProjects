@@ -1,0 +1,30 @@
+
+{
+  "title": "Solar Panel",
+  "summary": "Solar panels are devices used to convert light from the sun into usable electrical power. Though they produce relatively little power per panel, their benefit of maintenance-less operation makes them an appealing option for factories or for ships and constructs that cannot rely on fuel rods.",
+  "tiers": [
+    {
+      "name": "Solar Panel",
+      "size": "144 x 144 x 12 cm",
+      "mass": 3.3216,
+      "volume": 221.44,
+      "corrosionResistance": 510,
+      "composition": {
+        "aegisium": "40%",
+        "bastium": "10%",
+        "charodium": "30%",
+        "vokarium": "20%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "electricOut",
+          "description": "Output electricity",
+          "range": "50 e/s"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

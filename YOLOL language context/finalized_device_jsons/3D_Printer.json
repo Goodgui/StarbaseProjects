@@ -1,0 +1,196 @@
+
+{
+  "title": "3D Printer",
+  "summary": "Used with station or ship blueprint chips to automate the building of a blueprint.",
+  "tiers": [
+    {
+      "name": "Small printer",
+      "size": "216 x 108 x 216 cm",
+      "mass": 32128.85,
+      "volume": 3229.03,
+      "corrosionResistance": 439,
+      "composition": {
+        "vokarium": "18%",
+        "arkanium": "22%",
+        "kutonium": "20%",
+        "charodium": "15%",
+        "ajatite": "14%",
+        "bastium": "11%"
+      },
+      "materials": {
+        "Ajatite": 1173,
+        "Bastium": 921,
+        "Charodium": 1256,
+        "Merkerium": 1675,
+        "Tengium": 1843,
+        "Ukonium": 670,
+        "Vokarium": 838
+      },
+      "device_fields": [
+        {
+          "name": "PrintingRateLimit",
+          "description": "",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "PrintingRate",
+          "description": "",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "WorkingRateLimit",
+          "description": "",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "WorkingRate",
+          "description": "Shows the time for the CurrentItemWorkRemaining at the current moment, affected by the radiator efficiency.",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "CurrentItemWorkRemaining",
+          "description": "Shows amount of work remaining for selected item, calculated every time CurrentItem changes and printer is on (-1 if printer is not on).",
+          "range": "-1[0, inf]"
+        },
+        {
+          "name": "UtilityConnection",
+          "description": "Connects the printer's internal inventory to the station's/ship's inventory for material access and item output.",
+          "range": "0/1"
+        },
+        {
+          "name": "PrinterControl",
+          "description": "Used to control the printer. 0: off, 1: on, -1: manual cancel of ongoing operation.",
+          "range": "-1/0/1"
+        },
+        {
+          "name": "PrinterStatus",
+          "description": "Current state of the printer. 0: idle, 1: waiting for materials, 2: printing, 3: waiting for output.",
+          "range": "0/1/2/3"
+        },
+        {
+          "name": "PrinterOrderAmount",
+          "description": "Used to select the number of times full blueprint is printed. Decrements by 1 every time the final item on the blueprint is completed unless already at or below 0, printer repeats from the first piece of not 0. -1 repeats printing indefinitely.",
+          "range": "-1[0, inf]"
+        },
+        {
+          "name": "CurrentItem",
+          "description": "Index of selected item within blueprint chip.",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "BlueprintItemCount",
+          "description": "Amount of items in currently inserted blueprint chip. Updated when blueprint chip is inserted or removed (0 if no chip).",
+          "range": "[0, inf]"
+        }
+      ],
+      "other": {
+        "description": "The small 3D printer is a smaller, but slower version of the large printer. It has an integrated utility box and can accept its own fuel rod, or use power provided from other sources.",
+        "usage": [
+          "Insert fuel rod into the printer",
+          "Insert the blueprint chip",
+          "* You can buy these from the Marketplace.",
+          "Turn on the printer",
+          "* Change UtilityConnection field to 1, this is required to allow printer to put finished items into station storage.",
+          "* Change PrinterControl field to 1 and make sure PrinterOrderAmount is above 0 (should be 1 by default).",
+          "* Printer requires access to the building materials for each piece (through station storage or connected ore crates)"
+        ]
+      }
+    },
+    {
+      "name": "Large printer",
+      "size": "864 x 432 x 324 cm",
+      "mass": 721414.06,
+      "volume": 103206.59,
+      "corrosionResistance": 474,
+      "composition": {
+        "ajatite": "15.68%",
+        "charodium": "16.8%",
+        "vokarium": "11.2%",
+        "kutonium": "22.4%",
+        "arkanium": "24.64%",
+        "bastium": "0.31%",
+        "corazium": "8.96%"
+      },
+      "materials": {
+        "Ajatite": 38343,
+        "Bastium": 767,
+        "Charodium": 41082,
+        "Merkerium": 54776,
+        "Tengium": 60254,
+        "Ukonium": 21910,
+        "Vokarium": 27388
+      },
+      "device_fields": [
+        {
+          "name": "PrintingRateLimit",
+          "description": "",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "PrintingRate",
+          "description": "",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "WorkingRateLimit",
+          "description": "",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "WorkingRate",
+          "description": "Shows the time for the CurrentItemWorkRemaining at the current moment, affected by the radiator efficiency.",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "CurrentItemWorkRemaining",
+          "description": "Shows amount of work remaining for selected item, calculated every time CurrentItem changes and printer is on (-1 if printer is not on).",
+          "range": "-1[0, inf]"
+        },
+        {
+          "name": "UtilityConnection",
+          "description": "Connects the printer's internal inventory to the station's/ship's inventory for material access and item output.",
+          "range": "0/1"
+        },
+        {
+          "name": "PrinterControl",
+          "description": "Used to control the printer. 0: off, 1: on, -1: manual cancel of ongoing operation.",
+          "range": "-1/0/1"
+        },
+        {
+          "name": "PrinterStatus",
+          "description": "Current state of the printer. 0: idle, 1: waiting for materials, 2: printing, 3: waiting for output.",
+          "range": "0/1/2/3"
+        },
+        {
+          "name": "PrinterOrderAmount",
+          "description": "Used to select the number of times full blueprint is printed. Decrements by 1 every time the final item on the blueprint is completed unless already at or below 0, printer repeats from the first piece of not 0. -1 repeats printing indefinitely.",
+          "range": "-1[0, inf]"
+        },
+        {
+          "name": "CurrentItem",
+          "description": "Index of selected item within blueprint chip.",
+          "range": "[0, inf]"
+        },
+        {
+          "name": "BlueprintItemCount",
+          "description": "Amount of items in currently inserted blueprint chip. Updated when blueprint chip is inserted or removed (0 if no chip).",
+          "range": "[0, inf]"
+        }
+      ],
+      "other": {
+        "description": "The large 3D printer requires a Utility box to connect to a station's power grid and to access the station inventory for material and to output complete parts.",
+        "usage": [
+          "Prepare the printer",
+          "* Requires a lot of power, it's recommended to use a Utility box and to purchase electricity to the station storage.",
+          "* Radiators must be used to cool the printer, one printer needs approximately 17 radiators.",
+          "* Printer needs to be connected to a storage. Use pipe connection with a Utility box.",
+          "Insert a blueprint chip",
+          "Turn on the printer",
+          "* Change PrinterControl field to 1.",
+          "* Printer requires access to the building materials for each piece (through station storage or connected ore crates)"
+        ]
+      }
+    }
+  ],
+  "other": {}
+}

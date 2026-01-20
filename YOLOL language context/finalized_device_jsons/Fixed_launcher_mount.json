@@ -1,0 +1,26 @@
+
+{
+  "title": "Fixed Launcher Mount",
+  "summary": "A fixed mount for a torpedo launcher that enables YOLOL operation of the torpedo launcher.",
+  "tiers": [
+    {
+      "name": "Fixed Launcher Mount",
+      "size": "96 x 96 x 36 cm",
+      "mass": 1485.2,
+      "volume": 149.27,
+      "corrosionResistance": 390,
+      "composition": {
+        "ajatite": "20%",
+        "bastium": "55%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "modInterfaces": 1,
+        "deviceInterfaces": 1
+      }
+    }
+  ],
+  "other": {}
+}

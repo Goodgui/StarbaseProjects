@@ -1,0 +1,106 @@
+
+{
+    "title": "YOLOL rack",
+    "summary": "The YOLOL rack is the base device for any modular device rack. It does nothing on its own, except join the data network of adjacent racks. All the modules plug into a rack to provide actual functionality for a rack. It can connect to any rack adjacent to it from any side except the front and will form one network with those devices, which is a nice alternative to wiring each chip when using chip sockets. The socket core module provides a cable socket to connect a set of device racks to another network.",
+    "tiers": [
+        {
+            "name": "YOLOL rack",
+            "size": "48 x 48 x 48 cm",
+            "mass": 629.74,
+            "volume": 63.29,
+            "corrosionResistance": 450,
+            "composition": {
+                "ajatite": "40%",
+                "bastium": "25%",
+                "vokarium": "35%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "CurrentState",
+                    "description": "",
+                    "range": ""
+                },
+                {
+                    "name": "OnState",
+                    "description": "",
+                    "range": ""
+                },
+                {
+                    "name": "OffState",
+                    "description": "",
+                    "range": ""
+                },
+                {
+                    "name": "ButtonStyle",
+                    "description": "",
+                    "range": ""
+                }
+            ],
+            "other": {
+                "modInterfaces": 5
+            }
+        },
+        {
+            "name": "Chip core",
+            "size": "",
+            "mass": 316.6,
+            "volume": 31.82,
+            "corrosionResistance": 430,
+            "composition": {
+                "ajatite": "25%",
+                "bastium": "35%",
+                "vokarium": "40%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "YOLOLchips": 3,
+                "sockets": 0
+            }
+        },
+        {
+            "name": "Socket core",
+            "size": "",
+            "mass": 347.5,
+            "volume": 34.92,
+            "corrosionResistance": 430,
+            "composition": {
+                "ajatite": "15%",
+                "bastium": "35%",
+                "vokarium": "50%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "YOLOLchips": 2,
+                "sockets": 1
+            }
+        },
+        {
+            "name": "Chip Reader",
+            "size": "",
+            "mass": 384.4,
+            "volume": 38.63,
+            "corrosionResistance": 430,
+            "composition": {
+                "bastium": "35%",
+                "ajatite": "20%",
+                "vokarium": "45%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "YOLOLchips": 1,
+                "sockets": 0
+            }
+        }
+    ],
+    "other": {
+        "modules": [
+            "Chip Core: Basic module with three chip slots",
+            "Socket Core: Module with two chip slots, and a cable socket to connect the rack network to an external network",
+            "Chip Reader: Alternate chip module for one chip in a configuration that allows editing and monitoring"
+        ]
+    }
+}

@@ -1,0 +1,25 @@
+
+{
+  "title": "Rail Socket",
+  "summary": "Rail sockets are used to power rail networks and to transmit power to any connected rail mover.",
+  "tiers": [
+    {
+      "name": "Standard Rail Socket",
+      "size": "48 x 12 x 1.5 cm",
+      "mass": 18.7,
+      "volume": 1.88,
+      "corrosionResistance": 400,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "sockets": 2
+      }
+    }
+  ],
+  "other": {
+    "description": "Bolting a rail socket onto a rail piece allows cables connected to the socket to transmit power and data to the rail network."
+  }
+}

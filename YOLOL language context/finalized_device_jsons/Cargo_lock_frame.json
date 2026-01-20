@@ -1,0 +1,59 @@
+
+{
+    "title": "Cargo-lock frames",
+    "summary": "Cargo-lock frames are a number of devices that can be configured to form a cargo-lock frame assembly, which can be used to transport objects without needing to physically bolt them down. Cargo-lock frames create a stasis field that holds objects within them in place, and can be built to size as needed. For safety reasons, a cargo-lock frame won't activate if there is an endoskeleton inside them, and an active cargo-lock frame is similarly physically inaccessible to an endoskeleton.",
+    "tiers": [
+        {
+            "name": "48cm Linear",
+            "size": "",
+            "mass": 185,
+            "volume": 18.59,
+            "corrosionResistance": 340,
+            "composition": {
+                "bastium": "20.01%",
+                "kutonium": "30%",
+                "karnite": "15%",
+                "nhurgite": "15%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "144cm Linear",
+            "size": "",
+            "mass": 598,
+            "volume": 60.06,
+            "corrosionResistance": 340,
+            "composition": {
+                "bastium": "20.01%",
+                "kutonium": "30%",
+                "karnite": "15%",
+                "nhurgite": "15%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "48cm corner",
+            "size": "",
+            "mass": 429,
+            "volume": 43.09,
+            "corrosionResistance": 340,
+            "composition": {
+                "bastium": "20.01%",
+                "kutonium": "30%",
+                "karnite": "15%",
+                "nhurgite": "15%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

@@ -1,0 +1,25 @@
+
+{
+    "title": "Exorium Processing Unit Side Structure",
+    "summary": "Side structure for exorium processing unit. 2 side structures, together with 2 end covers, 2 top/bottom structures and 4 side covers, are required to complete the outer shell of the processing unit.",
+    "tiers": [
+        {
+            "name": "Exorium Processing Unit Side Structure",
+            "size": "576 x 204 x 72 cm",
+            "mass": 17147.08,
+            "volume": 1952.97,
+            "corrosionResistance": 480,
+            "composition": {
+                "ymrium": "5%",
+                "lukium": "45%",
+                "charodium": "20%",
+                "kutonium": "15%",
+                "aegisium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

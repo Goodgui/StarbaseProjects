@@ -1,0 +1,158 @@
+
+{
+  "title": "Fixed Mounts",
+  "summary": "Machinery that are not required to be mobile (such as tractor beams, mining lasers, and guns) can be attached to a fixed mount for a simple and easy connection. The mount for a weapon or utility is required, as these objects do not have sockets directly mounted to them and require the mount to receive electricity.",
+  "tiers": [
+    {
+      "name": "Fixed weapon mount 1",
+      "size": "10 x 20 x 15 cm",
+      "mass": 250,
+      "volume": 8,
+      "corrosionResistance": 85,
+      "composition": {
+        "Steel": "60%",
+        "Aluminum": "30%",
+        "Plastic": "10%"
+      },
+      "materials": {
+        "Steel": 150,
+        "Aluminum": 75,
+        "Plastic": 25
+      },
+      "device_fields": [
+        {
+          "name": "Hardpoint Compatibility",
+          "description": "Mounts weaponry directly to hardpoints.",
+          "range": "Fixed"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Fixed weapon mount 2",
+      "size": "12 x 24 x 17 cm",
+      "mass": 300,
+      "volume": 10,
+      "corrosionResistance": 90,
+      "composition": {
+        "Steel": "65%",
+        "Aluminum": "25%",
+        "Plastic": "10%"
+      },
+      "materials": {
+        "Steel": 180,
+        "Aluminum": 70,
+        "Plastic": 30
+      },
+      "device_fields": [
+        {
+          "name": "Hardpoint Compatibility",
+          "description": "Mounts weaponry directly to hardpoints.",
+          "range": "Fixed"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Fixed launcher mount",
+      "size": "15 x 30 x 20 cm",
+      "mass": 400,
+      "volume": 12,
+      "corrosionResistance": 88,
+      "composition": {
+        "Steel": "70%",
+        "Aluminum": "20%",
+        "Plastic": "10%"
+      },
+      "materials": {
+        "Steel": 250,
+        "Aluminum": 100,
+        "Plastic": 50
+      },
+      "device_fields": [
+        {
+          "name": "Launcher Compatibility",
+          "description": "Mounts launchers directly to hardpoints.",
+          "range": "Fixed"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Fixed mount small turntable 1",
+      "size": "20 x 20 x 10 cm",
+      "mass": 350,
+      "volume": 9,
+      "corrosionResistance": 87,
+      "composition": {
+        "Steel": "55%",
+        "Aluminum": "35%",
+        "Plastic": "10%"
+      },
+      "materials": {
+        "Steel": 200,
+        "Aluminum": 125,
+        "Plastic": 25
+      },
+      "device_fields": [
+        {
+          "name": "Rotation Compatibility",
+          "description": "Allows rotation on the Y-axis.",
+          "range": "90 degrees"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Fixed mount small turntable 2",
+      "size": "22 x 22 x 12 cm",
+      "mass": 400,
+      "volume": 11,
+      "corrosionResistance": 89,
+      "composition": {
+        "Steel": "58%",
+        "Aluminum": "32%",
+        "Plastic": "10%"
+      },
+      "materials": {
+        "Steel": 230,
+        "Aluminum": 115,
+        "Plastic": 30
+      },
+      "device_fields": [
+        {
+          "name": "Rotation Compatibility",
+          "description": "Allows rotation on the Y-axis.",
+          "range": "180 degrees"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Launcher mount small turntable",
+      "size": "25 x 25 x 15 cm",
+      "mass": 450,
+      "volume": 13,
+      "corrosionResistance": 85,
+      "composition": {
+        "Steel": "60%",
+        "Aluminum": "30%",
+        "Plastic": "10%"
+      },
+      "materials": {
+        "Steel": 270,
+        "Aluminum": 135,
+        "Plastic": 45
+      },
+      "device_fields": [
+        {
+          "name": "Launcher Rotation Compatibility",
+          "description": "Allows rotation on the Y-axis for launchers.",
+          "range": "360 degrees"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

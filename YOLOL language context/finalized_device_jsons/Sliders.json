@@ -1,0 +1,138 @@
+
+{
+    "title": "Sliders",
+    "summary": "Sliders are motors that produce lateral motion. They are functional siblings of hinges.",
+    "tiers": [
+        {
+            "name": "Slider (basic)",
+            "size": "72 x 144 x 24 cm",
+            "mass": 1454.9,
+            "volume": 146.22,
+            "corrosionResistance": 415,
+            "composition": {
+                "ajatite": "10%",
+                "bastium": "70%",
+                "kutonium": "5%",
+                "tengium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "DoorOpenState",
+                    "description": "Input field for requested door state. 0 is closed, 1 is fully open.",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "DoorCurrentState",
+                    "description": "Reports the current position of the door, on the same scale as DoorOpenState",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "EndPosition",
+                    "description": "The rotation/position the joint should be at when DoorOpenState is 1. Is measured in percents(%) relative to the maximum possible open state for prismatic joints, and degrees in hinge joints.",
+                    "range": "[-100,100]"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Slider (C-profile)",
+            "size": "72 x 144 x 48 cm",
+            "mass": 1984.9,
+            "volume": 199.49,
+            "corrosionResistance": 415,
+            "composition": {
+                "ajatite": "10%",
+                "bastium": "70%",
+                "kutonium": "5%",
+                "tengium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "DoorOpenState",
+                    "description": "Input field for requested door state. 0 is closed, 1 is fully open.",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "DoorCurrentState",
+                    "description": "Reports the current position of the door, on the same scale as DoorOpenState",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "EndPosition",
+                    "description": "The rotation/position the joint should be at when DoorOpenState is 1. Is measured in percents(%) relative to the maximum possible open state for prismatic joints, and degrees in hinge joints.",
+                    "range": "[-100,100]"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Slider (L-profile)",
+            "size": "60 x 144 x 24 cm",
+            "mass": 1403.3,
+            "volume": 141.04,
+            "corrosionResistance": 415,
+            "composition": {
+                "ajatite": "10%",
+                "bastium": "70%",
+                "kutonium": "5%",
+                "tengium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "DoorOpenState",
+                    "description": "Input field for requested door state. 0 is closed, 1 is fully open.",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "DoorCurrentState",
+                    "description": "Reports the current position of the door, on the same scale as DoorOpenState",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "EndPosition",
+                    "description": "The rotation/position the joint should be at when DoorOpenState is 1. Is measured in percents(%) relative to the maximum possible open state for prismatic joints, and degrees in hinge joints.",
+                    "range": "[-100,100]"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Slider (T-profile)",
+            "size": "60 x 144 x 24 cm",
+            "mass": 1317.7,
+            "volume": 132.43,
+            "corrosionResistance": 415,
+            "composition": {
+                "ajatite": "10%",
+                "bastium": "70%",
+                "kutonium": "5%",
+                "tengium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "DoorOpenState",
+                    "description": "Input field for requested door state. 0 is closed, 1 is fully open.",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "DoorCurrentState",
+                    "description": "Reports the current position of the door, on the same scale as DoorOpenState",
+                    "range": "[0,1]"
+                },
+                {
+                    "name": "EndPosition",
+                    "description": "The rotation/position the joint should be at when DoorOpenState is 1. Is measured in percents(%) relative to the maximum possible open state for prismatic joints, and degrees in hinge joints.",
+                    "range": "[-100,100]"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "instructions": "Sliders are most frequently interacted with via a button or YOLOL script, but can also be interacted with directly via the universal tool. They are not especially strong, and cannot be used to mount thrusters to a ship; nor do any of them have provisions to transfer power or propellant beyond the joint itself."
+    }
+}

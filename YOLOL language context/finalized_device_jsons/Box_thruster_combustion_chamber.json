@@ -1,0 +1,25 @@
+
+{
+    "title": "Box Thruster Combustion Chamber",
+    "summary": "The box thruster combustion chamber is a device that burns propellant to produce thrust force. Propellant and Electricity converters are attached to the combustion chamber and not the thruster body, allowing for complete backwards and forwards compatibility (e.g. tier 2 converters on a tier 3 box thruster).",
+    "tiers": [
+        {
+            "name": "Tier 1 combustion chamber",
+            "size": "288 x 96 x 132 cm",
+            "mass": 5972,
+            "volume": 600.2,
+            "corrosionResistance": 295,
+            "composition": {
+                "bastium": "35%",
+                "vokarium": "20%",
+                "charodium": "45%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "propellantIn": "41.28 p/s"
+            }
+        }
+    ],
+    "other": {}
+}

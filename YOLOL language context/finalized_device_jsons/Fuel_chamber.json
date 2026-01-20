@@ -1,0 +1,120 @@
+
+{
+    "title": "Fuel Chamber",
+    "summary": "Fuel chambers are an integral part of generators, as they convert raw fuel from fuel rods and deliver processed fuel to generator units.",
+    "tiers": [
+        {
+            "name": "Tier 1 fuel chamber",
+            "size": "192 x 96 x 96 cm",
+            "mass": 7628.8,
+            "volume": 765.83,
+            "corrosionResistance": 300,
+            "composition": {
+                "charodium": "50%",
+                "bastium": "25%",
+                "vokarium": "25%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "HeatProduction",
+                    "description": "Amount of heat the fuel chamber is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "FuelChamberFuel",
+                    "description": "Amount of fuel currently available in this chamber's fuel rod",
+                    "range": "0 - 300000"
+                },
+                {
+                    "name": "FuelChamberMaxFuel",
+                    "description": "Maximum amount of fuel that can be stored in this chamber's rod, zero if no rod",
+                    "range": "0 - 300000"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Tier 2 fuel chamber",
+            "size": "192 x 96 x 96 cm",
+            "mass": 7411.4,
+            "volume": 765.83,
+            "corrosionResistance": 380,
+            "composition": {
+                "charodium": "60%",
+                "aegisium": "20%",
+                "vokarium": "10%",
+                "ajatite": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "FuelChamberStoredHeat",
+                    "description": "Amount of heat currently stored in the fuel chamber",
+                    "range": "0 - 1500"
+                },
+                {
+                    "name": "FuelChamberMaxStoredHeat",
+                    "description": "Maximum amount of heat that can be stored in the fuel chamber",
+                    "range": "1500"
+                },
+                {
+                    "name": "FuelChamberUnitRateLimit",
+                    "description": "Upper limit for conversion rate for this fuel chamber, as a percentage.",
+                    "range": "0 - 100"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Tier 3 fuel chamber",
+            "size": "192 x 96 x 96 cm",
+            "mass": 6728.6,
+            "volume": 765.83,
+            "corrosionResistance": 485,
+            "composition": {
+                "charodium": "20%",
+                "aegisium": "10%",
+                "lukium": "20%",
+                "ymrium": "20%",
+                "arkanium": "15%",
+                "bastium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "FuelChamberUnitRate",
+                    "description": "Current conversion rate for this fuel chamber, expressed as a percentage.",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "FuelChamberFuel",
+                    "description": "Amount of fuel currently available in this chamber's fuel rod",
+                    "range": "0 - 300000"
+                },
+                {
+                    "name": "FuelChamberMaxFuel",
+                    "description": "Maximum amount of fuel that can be stored in this chamber's rod, zero if no rod",
+                    "range": "0 - 300000"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basicUsage": [
+            "NOTE! tier 1 generator parts are not compatible with Tier 2 or 3.",
+            "Tier 2 and tier 3 parts are compatible.",
+            "Receives 'Raw Fuel' from the fuel rod and converts it to 'Processed Fuel'.",
+            "This process also generates 'Heat'.",
+            "Distributes 'Processed Fuel' to generator units.",
+            "There are nine connectors, two on each long side and one on the 'back' side of the chamber.",
+            "Other modules can be attached to the connectors.",
+            "Fuel chambers produce heat proportional to their unit rate.",
+            "For every adjacent generator unit or fuel chamber, extra heat will be generated.",
+            "T1 fuel chambers require a nhurgite fuel rod, T2 and T3 fuel chambers require an exorium fuel rod.",
+            "One fuel rod can support three generator units, or 3000 (3750 for T3) units of electricity per second.",
+            "Enhancers have no effect on the fuel chamber."
+        ]
+    }
+}

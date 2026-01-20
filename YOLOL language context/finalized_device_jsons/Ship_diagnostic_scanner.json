@@ -1,0 +1,42 @@
+
+{
+  "title": "Ship diagnostic scanner",
+  "summary": "The ship diagnostic scanner is a device that reports durability errors. When mounted to a ship and cabled in properly, the scanner will output the total number of durability errors and the lowest strength factor value on the ship.",
+  "tiers": [
+    {
+      "name": "Ship diagnostic scanner",
+      "size": "48 x 48 x 24 cm",
+      "mass": 504.16,
+      "volume": 50.67,
+      "corrosionResistance": 567,
+      "composition": {
+        "ajatite": "35%",
+        "arkanium": "29%",
+        "bastium": "10%",
+        "vokarium": "26%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "Active",
+          "description": "The scanner turns off when this is set to 0 and on when set to anything else",
+          "range": "0 - 1"
+        },
+        {
+          "name": "StrengthFactor",
+          "description": "The current strength factor of the ship",
+          "range": "0 - ∞"
+        },
+        {
+          "name": "DurabilityErrors",
+          "description": "The number of durability errors the ship currently has",
+          "range": "X"
+        }
+      ],
+      "other": {
+        "sockets": 2
+      }
+    }
+  ],
+  "other": {}
+}

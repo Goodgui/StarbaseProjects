@@ -1,0 +1,52 @@
+
+{
+  "title": "Electricity Converter",
+  "summary": "The electricity converter is a device that takes power from a ship's power network and converts it into local power, which can be used by thrusters.",
+  "tiers": [
+    {
+      "name": "Tier 1 electricity converter",
+      "size": "60 x 36 x 36 cm",
+      "mass": 181.5,
+      "volume": 18.24,
+      "corrosionResistance": 420,
+      "composition": {
+        "bastium": "40%",
+        "vokarium": "60%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    },
+    {
+      "name": "Tier 2 electricity converter",
+      "size": "60 x 36 x 36 cm",
+      "mass": 181.5,
+      "volume": 18.24,
+      "corrosionResistance": 500,
+      "composition": {
+        "arkanium": "20%",
+        "bastium": "30%",
+        "vokarium": "50%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    },
+    {
+      "name": "Tier 3 electricity converter",
+      "size": "60 x 36 x 36 cm",
+      "mass": 170.7,
+      "volume": 18.24,
+      "corrosionResistance": 330,
+      "composition": {
+        "kutonium": "30%",
+        "xhalium": "20%",
+        "vokarium": "50%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

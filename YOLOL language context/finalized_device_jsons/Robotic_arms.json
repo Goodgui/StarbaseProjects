@@ -1,0 +1,68 @@
+
+{
+    "title": "Robot Arms",
+    "summary": "Robot arms are a series of mechanical joints that enable a wide variety of automated tasks, such as ship-building factories and assembly lines. Each segment can be controlled individually through a player's universal tool, or by a device such as a lever, but these movements can also be computed automatically. Robot arms have a special tool-head at their end, which allows a user to equip tools to perform specific tasks. They can also accept a standard hardpoint onto the tool-head, which enables the use of such devices as a rangefinder or any of a variety of weapons.",
+    "tiers": [
+        {
+            "name": "Small Robot Arm",
+            "size": "156 x 156 x 432 cm",
+            "mass": 9236.2,
+            "volume": 928.26,
+            "corrosionResistance": 300,
+            "composition": {
+                "bastium": "100%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "TargetArmLength",
+                    "description": "Telescoping arm target length",
+                    "range": "[0,100]: percent of maximum extension"
+                },
+                {
+                    "name": "CurrentArmLength",
+                    "description": "Current arm length updated during arm movement",
+                    "range": "[0,100]: percent of maximum extension"
+                },
+                {
+                    "name": "EndPosition",
+                    "description": "Extension at maximum arm length",
+                    "range": ""
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Medium Robot Arm",
+            "size": "156 x 156 x 720 cm",
+            "mass": 14382.2,
+            "volume": 1445.45,
+            "corrosionResistance": 300,
+            "composition": {
+                "bastium": "100%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "TargetArmAngle",
+                    "description": "Rotating joint target angle",
+                    "range": "[-180,180]: degrees"
+                },
+                {
+                    "name": "CurrentArmAngle",
+                    "description": "Rotating joint current angle updated during arm rotation",
+                    "range": "[-180,180]: degrees"
+                },
+                {
+                    "name": "MaxRotation",
+                    "description": "Maximum rotation",
+                    "range": ""
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "Basic_information": "Robot arms consist of two types of joints, revolute and prismatic, which can be stacked together to form articulated arms of varying complexity. The basic arm configuration has one or two telescoping segments, and an end segment with a revolute joint. More arms or tool holders can be attached to this revolute joint. The base of any arm combination has to be attached to a special turret base joint. There are four different sizes of the basic arm."
+    }
+}

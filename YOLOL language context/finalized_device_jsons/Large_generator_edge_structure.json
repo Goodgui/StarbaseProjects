@@ -1,0 +1,36 @@
+
+{
+  "title": "Large Generator Edge Structure",
+  "summary": "Edge structure for large generator unit. 4 edge structures, together with 2 end covers, 2 side structures and 8 corner structures, form the outer shell of a large generator unit.",
+  "tiers": [
+    {
+      "name": "",
+      "size": "264 x 288 x 288 cm",
+      "mass": 23831.47,
+      "volume": 2714.29,
+      "corrosionResistance": 368,
+      "composition": {
+        "ymrium": "40%",
+        "lukium": "17%",
+        "charodium": "23%",
+        "valkite": "10%",
+        "kutonium": "10%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "GeneratorUnitStoredHeat",
+          "description": "Current value for stored heat",
+          "range": "0 - 1,500"
+        },
+        {
+          "name": "GeneratorUnitMaxStoredHeat",
+          "description": "Maximum value for stored heat",
+          "range": "0 - 1,500"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

@@ -1,0 +1,26 @@
+
+{
+  "title": "Plasma Thruster Frame",
+  "summary": "The plasma thruster frame is a component of the plasma thruster that mounts the superconductors to the engine of the thruster. Four of these are required for a properly assembled plasma thruster, arranged in a 2 x 2 pattern.",
+  "tiers": [
+    {
+      "name": "Plasma Thruster Frame",
+      "size": "288 x 288 x 144 cm",
+      "mass": 33507.7,
+      "volume": 3579.88,
+      "corrosionResistance": 440,
+      "composition": {
+        "aegisium": "25%",
+        "arkanium": "5%",
+        "charodium": "10%",
+        "kutonium": "35%",
+        "ymrium": "15%",
+        "vokarium": "10%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

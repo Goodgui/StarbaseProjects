@@ -1,0 +1,92 @@
+
+{
+    "title": "Cradle",
+    "summary": "Cradles are device platforms that enable devices mounted to turntables to pitch forward and backwards. They are a pivotal part of any turret system, and can mount many devices such as weapons or tools like the mining laser.",
+    "tiers": [
+        {
+            "name": "Basic Cradle",
+            "size": "144 x 144 x 108 cm",
+            "mass": 6603.91,
+            "volume": 663.71,
+            "corrosionResistance": 340,
+            "composition": {
+                "bastium": "80%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "TurretPitch",
+                    "description": "Target pitch of the cradle",
+                    "range": "0"
+                },
+                {
+                    "name": "TurretCurrentPitch",
+                    "description": "Current rotation of the cradle",
+                    "range": "0"
+                },
+                {
+                    "name": "MaxRotation",
+                    "description": "High limit of the rotation",
+                    "range": "180 / 160 on basic cradle"
+                },
+                {
+                    "name": "MinRotation",
+                    "description": "Low limit of the rotation",
+                    "range": "-180 / -20 on basic cradle"
+                },
+                {
+                    "name": "TargetVelocity",
+                    "description": "Target velocity with which the cradle rotates",
+                    "range": "3"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Advanced Cradle",
+            "size": "204 x 204 x 204 cm",
+            "mass": 7937.51,
+            "volume": 797.74,
+            "corrosionResistance": 340,
+            "composition": {
+                "bastium": "80%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "TurretPitch",
+                    "description": "Target pitch of the cradle",
+                    "range": "0"
+                },
+                {
+                    "name": "TurretCurrentPitch",
+                    "description": "Current rotation of the cradle",
+                    "range": "0"
+                },
+                {
+                    "name": "MaxRotation",
+                    "description": "High limit of the rotation",
+                    "range": "180 / 160 on basic cradle"
+                },
+                {
+                    "name": "MinRotation",
+                    "description": "Low limit of the rotation",
+                    "range": "-180 / -20 on basic cradle"
+                },
+                {
+                    "name": "TargetVelocity",
+                    "description": "Target velocity with which the cradle rotates",
+                    "range": "3"
+                }
+            ],
+            "other": {
+                "deviceInterfaces": "2"
+            }
+        }
+    ],
+    "other": {
+        "generalInstructions": "A cradle's target rotation can be set with the universal tool, or by connecting it to a control device such as a lever or a button. The cradle's turret rotation device field will rotate the cradle to the specified number in degrees, and does not allow relative adjustments (eg: +5 or -5). Cradles must be mounted to turntables in order to function, as they do not have other interfaces like a hardpoint. The speed at which a cradle rotates is determined by the mass attached to it, and adding too many devices to a cradle will slow it severely. Cradles like the advanced cradle also have provisions for mounting devices to the bases on their outward-facing 'ears'."
+    }
+}

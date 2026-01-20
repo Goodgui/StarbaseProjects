@@ -1,0 +1,36 @@
+
+{
+    "title": "Corner Structure for Large Generator",
+    "summary": "Corner structure for large generator. 4 each of corner 1 and 2 (8 corner structures in total), together with 2 end covers, 2 side structures and 4 corner structures, form the outer shell of a large generator unit. Resource details: Heat: Storage 1500 units, dissipation 5 units per second, radiator cooling 75 units per second.",
+    "tiers": [
+        {
+            "name": "Corner Structure",
+            "size": "192 x 288 x 288 cm",
+            "mass": 26485.05,
+            "volume": 3016.52,
+            "corrosionResistance": 368,
+            "composition": {
+                "ymrium": "40%",
+                "lukium": "17%",
+                "charodium": "23%",
+                "valkite": "10%",
+                "kutonium": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "GeneratorUnitStoredHeat",
+                    "description": "Current value for stored heat",
+                    "range": "0 - 1,500"
+                },
+                {
+                    "name": "GeneratorUnitMaxStoredHeat",
+                    "description": "Maximum value for stored heat",
+                    "range": "0 - 1,500"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

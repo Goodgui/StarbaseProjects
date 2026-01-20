@@ -1,0 +1,26 @@
+
+{
+  "title": "Power plug",
+  "summary": "The power plug is a simple tool used to connect a modular device panel like the control table to the cable network via a socket, or vice versa.",
+  "tiers": [
+    {
+      "name": "Power plug",
+      "size": "24 x 24 x 12 cm",
+      "mass": 40.60,
+      "volume": 4.08,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "electricIn": "10,000 e/s",
+        "electricOut": "10,000 e/s",
+        "sockets": 1,
+        "modInterfaces": 1
+      }
+    }
+  ],
+  "other": {}
+}

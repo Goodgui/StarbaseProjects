@@ -1,0 +1,92 @@
+
+{
+  "title": "Torpedo Launcher",
+  "summary": "The torpedo launcher is a multi-component device used to store, prime, and launch torpedoes.",
+  "tiers": [
+    {
+      "name": "Launcher (end)",
+      "size": "132 x 90 x 90 cm",
+      "mass": 5115.1,
+      "volume": 582.59,
+      "corrosionResistance": 345,
+      "composition": {
+        "ymrium": "35%",
+        "kutonium": "40%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "tube",
+          "description": "Identifier of tube",
+          "range": "X"
+        },
+        {
+          "name": "LauncherLock",
+          "description": "Should the launcher's torpedo be locked in place?",
+          "range": "0 - 1"
+        },
+        {
+          "name": "selectedTube",
+          "description": "Which torpedo tube is currently selected and thus is ready to fire",
+          "range": "X"
+        },
+        {
+          "name": "tubeStatus",
+          "description": "Status of the tube's magazine",
+          "range": "\"Empty\" / \"Locked\""
+        },
+        {
+          "name": "launchTorpedo",
+          "description": "Launch the currently selected torpedo",
+          "range": "0 - 1"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Launcher (middle)",
+      "size": "144 x 90 x 90 cm",
+      "mass": 5034.6,
+      "volume": 573.42,
+      "corrosionResistance": 345,
+      "composition": {
+        "ymrium": "35%",
+        "kutonium": "20%",
+        "charodium": "15%",
+        "aegisium": "30%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    },
+    {
+      "name": "Launcher (front)",
+      "size": "48 x 90 x 90 cm",
+      "mass": 1331.8,
+      "volume": 151.68,
+      "corrosionResistance": 345,
+      "composition": {
+        "ymrium": "35%",
+        "kutonium": "40%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {
+    "basicUsage": [
+      "The entire tube must first be mounted to gain access to the device fields, and only the end part provides access to the device fields required to operate the torpedo tube.",
+      "A torpedo must be snapped inside the torpedo launcher",
+      "The torpedo tube should have its 'LauncherLock' device field toggled to '1' in order to lock the torpedo in place",
+      "The 'launchTorpedo' field should be toggled to '1' to fire the torpedo"
+    ],
+    "weaponData": {
+      "muzzleVelocity": "~110 m/s",
+      "projectileVoxelMass": "499 kv",
+      "magazineCapacity": 1
+    }
+  }
+}

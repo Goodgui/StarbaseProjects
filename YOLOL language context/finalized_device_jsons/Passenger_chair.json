@@ -1,0 +1,35 @@
+
+{
+  "title": "Passenger Chair",
+  "summary": "Unlike pilot chairs, passenger chairs serve only a singular purpose: To provide a place for an endoskeleton to relax after a long day in the belt. Passenger chairs have no key-binding functionality, and no electrical sockets on their stands. Passenger seats can be assembled from two pieces bolted together, though the seat is functional as a single part: Seat, Stand.",
+  "tiers": [
+    {
+      "name": "Passenger Chair (Assembled)",
+      "size": "156 x 50 x 90 cm",
+      "mass": 1494.78,
+      "volume": 150.23,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "75%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    },
+    {
+      "name": "Passenger Chair Stand",
+      "size": "",
+      "mass": 0,
+      "volume": 0,
+      "corrosionResistance": 0,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

@@ -1,0 +1,25 @@
+
+{
+    "title": "Fixed mount for armament 1",
+    "summary": "A fixed mount for a variety of devices. This device enables YOLOL operation of ship weapons or utility devices such as mining lasers, and can mount one device.",
+    "tiers": [
+        {
+            "name": "Type 1",
+            "size": "96 x 96 x 36 cm",
+            "mass": 895.6,
+            "volume": 90.01,
+            "corrosionResistance": 330,
+            "composition": {
+                "bastium": "85%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "modInterfaces": 1,
+                "deviceInterfaces": 1
+            }
+        }
+    ],
+    "other": {}
+}

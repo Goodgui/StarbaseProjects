@@ -1,0 +1,24 @@
+
+{
+  "title": "Large Module Connector",
+  "summary": "Used to connect large generator modules together, enabling resource flow between devices without placing the units directly adjacent to each other. Attaches to the connection points on large generator, exorium tank and exorium processing unit end covers.",
+  "tiers": [
+    {
+      "name": "Large Module Connector",
+      "size": "144 x 72 x 72 cm",
+      "mass": 2591.33,
+      "volume": 295.14,
+      "corrosionResistance": 532,
+      "composition": {
+        "ymrium": "40%",
+        "aegisium": "20%",
+        "lukium": "12%",
+        "vokarium": "28%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

@@ -1,0 +1,234 @@
+
+{
+    "title": "Flight Control Unit",
+    "summary": "Flight control units (FCU) receive input from control devices like levers and - in conjunction with the Main Flight Computer (MFC) - determines which thrusters to fire to achieve the desired maneuvering. FCUs come in three varieties with progressively more control schema with each successive upgrade, and several can be used on a single ship to allow for cockpits placed in unusual orientations.",
+    "tiers": [
+        {
+            "name": "Basic FCU",
+            "size": "48 x 48 x 24 cm",
+            "mass": 514,
+            "volume": 51.66,
+            "corrosionResistance": 460,
+            "composition": {
+                "bastium": "20%",
+                "ajatite": "60%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "FcuMfcIO",
+                    "description": "For connecting the Main flight computer",
+                    "range": "All"
+                },
+                {
+                    "name": "FcuInputRange",
+                    "description": "Scales the accepted input range",
+                    "range": "100"
+                },
+                {
+                    "name": "FcuGeneralMultiplier",
+                    "description": "A \"soft power switch\", scales all output",
+                    "range": "100"
+                },
+                {
+                    "name": "FcuForward",
+                    "description": "Moves the ship straight forward or combines FcuFwdBwd rotations with the forward movement",
+                    "range": "0 to 100"
+                },
+                {
+                    "name": "FcuBackward",
+                    "description": "Moves the ship straight backward or combines FcuFwdBwd rotations with the backward movement",
+                    "range": "0 to 100"
+                },
+                {
+                    "name": "FcuRotationalPitch",
+                    "description": "In-place pitch rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRotationalYaw",
+                    "description": "In-place yaw rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRotationalRoll",
+                    "description": "In-place roll rotation",
+                    "range": "-100 to 100"
+                }
+            ],
+            "other": {
+                "electricIn": "0.5 e/s",
+                "sockets": 2
+            }
+        },
+        {
+            "name": "Advanced FCU",
+            "size": "48 x 48 x 24 cm",
+            "mass": 774.9,
+            "volume": 51.66,
+            "corrosionResistance": 455,
+            "composition": {
+                "charodium": "15%",
+                "ajatite": "12%",
+                "vokarium": "73%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "FcuMfcIO",
+                    "description": "For connecting the Main flight computer",
+                    "range": "All"
+                },
+                {
+                    "name": "FcuInputRange",
+                    "description": "Scales the accepted input range",
+                    "range": "100"
+                },
+                {
+                    "name": "FcuGeneralMultiplier",
+                    "description": "A \"soft power switch\", scales all output",
+                    "range": "100"
+                },
+                {
+                    "name": "FcuForward",
+                    "description": "Moves the ship straight forward or combines FcuFwdBwd rotations with the forward movement",
+                    "range": "0 to 100"
+                },
+                {
+                    "name": "FcuBackward",
+                    "description": "Moves the ship straight backward or combines FcuFwdBwd rotations with the backward movement",
+                    "range": "0 to 100"
+                },
+                {
+                    "name": "FcuRotationalPitch",
+                    "description": "In-place pitch rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRotationalYaw",
+                    "description": "In-place yaw rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRotationalRoll",
+                    "description": "In-place roll rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuUpDown",
+                    "description": "Moves the ship straight up or down",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRightLeft",
+                    "description": "Moves the ship straight right or left",
+                    "range": "-100 to 100"
+                }
+            ],
+            "other": {
+                "electricIn": "0.5 e/s",
+                "sockets": 2
+            }
+        },
+        {
+            "name": "Premium FCU",
+            "size": "48 x 48 x 24 cm",
+            "mass": 483.8,
+            "volume": 51.69,
+            "corrosionResistance": 431,
+            "composition": {
+                "kutonium": "15%",
+                "xhalium": "25%",
+                "arkanium": "22%",
+                "vokarium": "10%",
+                "lukium": "10%",
+                "ajatite": "18%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "FcuMfcIO",
+                    "description": "For connecting the Main flight computer",
+                    "range": "All"
+                },
+                {
+                    "name": "FcuInputRange",
+                    "description": "Scales the accepted input range",
+                    "range": "100"
+                },
+                {
+                    "name": "FcuGeneralMultiplier",
+                    "description": "A \"soft power switch\", scales all output",
+                    "range": "100"
+                },
+                {
+                    "name": "FcuForward",
+                    "description": "Moves the ship straight forward or combines FcuFwdBwd rotations with the forward movement",
+                    "range": "0 to 100"
+                },
+                {
+                    "name": "FcuBackward",
+                    "description": "Moves the ship straight backward or combines FcuFwdBwd rotations with the backward movement",
+                    "range": "0 to 100"
+                },
+                {
+                    "name": "FcuRotationalPitch",
+                    "description": "In-place pitch rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRotationalYaw",
+                    "description": "In-place yaw rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRotationalRoll",
+                    "description": "In-place roll rotation",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuUpDown",
+                    "description": "Moves the ship straight up or down",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuRightLeft",
+                    "description": "Moves the ship straight right or left",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuFwdBwdPitch",
+                    "description": "Rotation combined to forward/backward movement",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuFwdBwdYaw",
+                    "description": "Rotation combined to forward/backward movement",
+                    "range": "-100 to 100"
+                },
+                {
+                    "name": "FcuFwdBwdRoll",
+                    "description": "Rotation combined to forward/backward movement",
+                    "range": "-100 to 100"
+                }
+            ],
+            "other": {
+                "electricIn": "0.5 e/s",
+                "sockets": 2
+            }
+        }
+    ],
+    "other": {
+        "Basic information": [
+            "An FCU's input devices, such as buttons or levers, need to be in the same network as the FCU for them to function.",
+            "Control devices are mapped to an FCU's different inputs by matching their device fields.",
+            "FCUs must be connected to the MFC in order to function properly.",
+            "Each thruster group is controlled by exactly one MFC. There can be several MFCs in one ship.",
+            "The FCU must be installed in a correct orientation, the three arrows on the top of the FCU point towards the front of the ship."
+        ],
+        "Basic FCU": "Allows forward, backwards, pitch, yaw, and roll. Will automatically balance the ship while maneuvering.",
+        "Advanced FCU": "Allows all of the maneuvers and features of a basic FCU but adds lateral and vertical strafing.",
+        "Premium FCU": "Allows all of the maneuvers and features of an advanced FCU but adds functionality to coordinate forward and backward movement with pitch, roll, and yaw movements. This is particularly noticeable on large ships."
+    }
+}

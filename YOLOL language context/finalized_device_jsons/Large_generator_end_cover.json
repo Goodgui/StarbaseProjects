@@ -1,0 +1,36 @@
+
+{
+    "title": "Large Generator End Cover",
+    "summary": "End cover for large generator unit. 2 end covers, together with 2 side structures, 4 edge structures and 8 corner structures, form the outer shell of a large generator unit. Includes connection point to link with other large generator parts or large module connector.",
+    "tiers": [
+        {
+            "name": "Large Generator End Cover",
+            "size": "348 x 348 x 156 cm",
+            "mass": 31172.86,
+            "volume": 3550.44,
+            "corrosionResistance": 368,
+            "composition": {
+                "ymrium": "40%",
+                "lukium": "17%",
+                "charodium": "23%",
+                "valkite": "10%",
+                "kutonium": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "GeneratorUnitStoredHeat",
+                    "description": "Current value for stored heat",
+                    "range": "0 - 1,500"
+                },
+                {
+                    "name": "GeneratorUnitMaxStoredHeat",
+                    "description": "Maximum value for stored heat",
+                    "range": "0 - 1,500"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

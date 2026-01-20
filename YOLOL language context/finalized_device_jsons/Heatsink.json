@@ -1,0 +1,101 @@
+
+{
+    "title": "Heatsink",
+    "summary": "A heatsink is an integral part to most high-performance power plants, and is used to rapidly store or transfer heat away from generators. Heatsinks also double as Duct.",
+    "tiers": [
+        {
+            "name": "Heatsink, Cube",
+            "size": "96 x 96 x 96 cm",
+            "mass": 5074.5,
+            "volume": 510.0,
+            "corrosionResistance": 440,
+            "composition": {
+                "vokarium": "75%",
+                "bastium": "15%",
+                "charodium": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "HeatTransferRateLimit",
+                    "description": "Maximum heat transfer to radiators, expressed as a percentage",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "HeatTransferRate",
+                    "description": "Current heat transfer to radiators, expressed as a percentage",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "HeatsinkStoredHeat",
+                    "description": "Amount of heat stored inside the heatsink",
+                    "range": "0 - 15,000"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Heatsink, Plate",
+            "size": "192 x 192 x 24 cm",
+            "mass": 5074.5,
+            "volume": 510.0,
+            "corrosionResistance": 440,
+            "composition": {
+                "vokarium": "75%",
+                "bastium": "15%",
+                "charodium": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "HeatTransferRateLimit",
+                    "description": "Maximum heat transfer to radiators, expressed as a percentage",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "HeatTransferRate",
+                    "description": "Current heat transfer to radiators, expressed as a percentage",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "HeatsinkStoredHeat",
+                    "description": "Amount of heat stored inside the heatsink",
+                    "range": "0 - 15,000"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Heatsink, Beam",
+            "size": "384 x 48 x 48 cm",
+            "mass": 5074.5,
+            "volume": 510.0,
+            "corrosionResistance": 440,
+            "composition": {
+                "vokarium": "75%",
+                "bastium": "15%",
+                "charodium": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "HeatTransferRateLimit",
+                    "description": "Maximum heat transfer to radiators, expressed as a percentage",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "HeatTransferRate",
+                    "description": "Current heat transfer to radiators, expressed as a percentage",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "HeatsinkStoredHeat",
+                    "description": "Amount of heat stored inside the heatsink",
+                    "range": "0 - 15,000"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

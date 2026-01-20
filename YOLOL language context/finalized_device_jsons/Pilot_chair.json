@@ -1,0 +1,38 @@
+
+{
+  "title": "Pilot chair",
+  "summary": "Pilot chairs are a unique type of seat: Not only can they provided convenient modular interfaces for devices such as levers and buttons, but they also enable the user to configure key-binds for controllable devices within a short radius around them.",
+  "tiers": [
+    {
+      "name": "Pilot chair",
+      "size": "156 x 100 x 144 cm",
+      "mass": 2784.30,
+      "volume": 279.83,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium (chair)": "65%",
+        "vokarium (chair)": "35%",
+        "ajatite (control table)": "40%",
+        "bastium (control table)": "45%",
+        "vokarium (control table)": "15%",
+        "bastium (armrest)": "100%",
+        "bastium (stand)": "95%",
+        "vokarium (stand)": "5%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "modInterfaces",
+          "description": "On control table",
+          "range": "24 x 24 cm x11, 12 x 24 cm x9"
+        }
+      ],
+      "other": {
+        "sockets": 2
+      }
+    }
+  ],
+  "other": {
+    "Basic information": "A pilot's chair provides additional support and comfort for endoskeletons during long journeys in space. The armrests provide a convenient mounting point for input devices, but so too does the control table: A large panel packed with 20 modular interfaces to support screens, buttons, and more. Pilot seats can be assembled from four pieces bolted together, though the seat is functional as a single part: Seat, Stand, Two sides (arm rests). Levers and buttons can be interacted with through keybinds when they are within roughly 2m of the pilot seat, the seat does not need to be connected to the cable network to do this. The cable connection just provides power/data to devices that can be mounted on the control table. The default key of 'v' is used to open the keybinds menu while sat in a pilot chair."
+  }
+}

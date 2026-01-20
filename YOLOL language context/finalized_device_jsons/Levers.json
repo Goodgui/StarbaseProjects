@@ -1,0 +1,64 @@
+
+{
+  "title": "Levers",
+  "summary": "Levers are interactable devices used mainly for controlling devices and machinery. They have many configurable options to allow them to be used in a plethora of ways, and come in two visually identical but functionally distinct forms: A regular lever, and a centering lever. A regular lever (typically) starts at its minimum value, and can be adjusted upwards, while a centering lever starts at a value between its minima and maxima.",
+  "tiers": [
+    {
+      "name": "Levers",
+      "size": "24 x 72 x 24 cm",
+      "mass": 174.32,
+      "volume": 17.52,
+      "corrosionResistance": 400,
+      "composition": {
+        "ajatite": "40%",
+        "bastium": "50%",
+        "vokarium": "10%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "LeverState",
+          "description": "Lever's current state between LeverMinOutput and LeverMaxOutput",
+          "range": "LeverMinOutput - LeverMaxOutput"
+        },
+        {
+          "name": "LeverMinOutput",
+          "description": "Unidirectional - Output in low end, Bidirectional - Output in left end",
+          "range": ""
+        },
+        {
+          "name": "LeverMaxOutput",
+          "description": "Unidirectional - Output in high end, Bidirectional - Output in right end",
+          "range": ""
+        },
+        {
+          "name": "LeverCenterOutput",
+          "description": "Output value when the lever is in the center",
+          "range": ""
+        },
+        {
+          "name": "LeverCenterDeadZone",
+          "description": "How large is the dead zone in the center of an unidirectional lever",
+          "range": ""
+        },
+        {
+          "name": "LeverCenteringSpeed",
+          "description": "How fast does (unidirectional lever reset to low end)(bidirectional lever reset to center) once released",
+          "range": ""
+        },
+        {
+          "name": "LeverBindsMoveSpeed",
+          "description": "How fast does the lever move with binds",
+          "range": ""
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "Basic information": {
+      "Uni-directional levers": "Have 'zero' in one end and maximum in the opposite end. Lowering the maximum value lowers the given lever's maximum output to a device.",
+      "Bi-directional levers": "Have minimum and maximum in the far ends and the middle/neutral value is 50. Minimum output has to be lower than the neutral value. Default is 0. Maximum has to be higher than the neutral value. Default is 100."
+    }
+  }
+}

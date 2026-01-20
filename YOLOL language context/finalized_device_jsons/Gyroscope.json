@@ -1,0 +1,50 @@
+
+{
+    "title": "Gyroscope",
+    "summary": "Gyroscope devices are used to track device rotation over yaw, pitch and roll axes relative to a calibrated 0-pose. Calibrate 0-pose by setting GyroCalibrateId to 1, it will automatically return to 0 after calibration is complete. Due to the device's construction, roll delta values are limited to a range of [-90,90] and rolling further than that will cause the yaw and pitch values to change.",
+    "tiers": [
+        {
+            "name": "Gyroscope",
+            "size": "48 x 48 x 24 cm",
+            "mass": 338.0,
+            "volume": 38.951,
+            "corrosionResistance": null,
+            "composition": {
+                "arkanium": "15%",
+                "bastium": "30%",
+                "bastonium": "35%",
+                "vokarium": "20%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "GyroCalibrate",
+                    "description": "Reset gyroscope and set a 0-position",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "GyroPitch",
+                    "description": "Pitch offset",
+                    "range": "-180 to 180"
+                },
+                {
+                    "name": "GyroYaw",
+                    "description": "Yaw offset",
+                    "range": "-180 to 180"
+                },
+                {
+                    "name": "GyroRoll",
+                    "description": "Roll offset",
+                    "range": "-90 to 90"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basic_information": [
+            "Gyroscope resets after each ship reloading/rehosting",
+            "Gyroscope can work without electricity"
+        ]
+    }
+}

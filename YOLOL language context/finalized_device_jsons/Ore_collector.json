@@ -1,0 +1,35 @@
+
+{
+    "title": "Ore Collector",
+    "summary": "The ore collector is a device that efficiently collects mined ore, and is often used in conjunction with the mining laser. They are also used in the tutorial halls at the mining job. A value of 2,000 in the Power field is recommended for 2 or more lasers, with an extra 1,000 per lasers above 4. Alternatively, multiple collectors may be used.",
+    "tiers": [
+        {
+            "name": "Ore Collector",
+            "size": "108 x 84 x 60 cm",
+            "mass": 2159,
+            "volume": 223.2,
+            "corrosionResistance": 710,
+            "composition": {
+                "aegisium": "47%",
+                "ajatite": "22%",
+                "arkanium": "19%",
+                "exorium": "12%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ToggleOn",
+                    "description": "Ore collector turns off when this is set to 0 and on when set to anything else",
+                    "range": "0 - 1"
+                },
+                {
+                    "name": "Power",
+                    "description": "Determines how fast the collector collects ore, and how much power it consumes in KV.",
+                    "range": "0 - 6000"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

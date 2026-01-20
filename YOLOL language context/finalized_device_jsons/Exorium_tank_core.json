@@ -1,0 +1,36 @@
+
+{
+    "title": "Exorium Tank Body, Core",
+    "summary": "Core of the exorium tank, positioned inside the outer shell. Required for tank to be able to function. Capacity: 100 000 000 units To refuel the tank: remove core, refuel the core with crafting.",
+    "tiers": [
+        {
+            "name": "Exorium Tank Body, Core",
+            "size": "576 x 576 x 576 cm",
+            "mass": 23896.88,
+            "volume": 2721.74,
+            "corrosionResistance": 610,
+            "composition": {
+                "ymrium": "40%",
+                "aegisium": "50%",
+                "vokarium": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ContainerStoredResource",
+                    "description": "Total volume of stored fuel",
+                    "range": "0 - 100,000,000"
+                },
+                {
+                    "name": "ContainerMaxResource",
+                    "description": "Maximum capacity of stored fuel",
+                    "range": "100,000,000"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "instructions": "To refuel the tank: remove core, refuel the core with crafting."
+    }
+}

@@ -1,0 +1,33 @@
+
+{
+  "title": "Utility tool capacitor",
+  "summary": "The utility tool capacitor is a device used to store power for devices that require quick discharge.",
+  "tiers": [
+    {
+      "name": "Utility tool capacitor",
+      "size": "60 x 24 x 26 cm",
+      "mass": 358.39,
+      "volume": 36.02,
+      "corrosionResistance": 460,
+      "composition": {
+        "bastium": "20%",
+        "vokarium": "80%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "StoredLocalPower",
+          "description": "How much power is stored in the capacitor",
+          "range": "0 - 4000"
+        },
+        {
+          "name": "MaxLocalPower",
+          "description": "Maximum amount of power that can be stored",
+          "range": "4000"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

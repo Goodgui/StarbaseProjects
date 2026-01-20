@@ -1,0 +1,19 @@
+xsp=:x-(x1+x2+x3)/3 ysp=:y-(y1+y2+y3)/3 zsp=:z-(z1+z2+z3)/3
+x3=x2 y3=y2 z3=z2 x2=x1 y2=y1 z2=z1 x1=:x y1=:y z1=:z
+::Direction="X: "+xsp+"m/s\nY: "+ysp+"m/s\nZ: "+zsp+"m/s" goto1
+
+
+// kalman filter
+n=.125 e=.1 p=1 m=1 s=0 c=0
+s*=p c=c*p^2+n K=m*c/(m*c*m+e) s+=K*(:in-m*s) c=(1-K*m)*c :out=s goto2
+
+// n -> MesurementNoize
+// e -> EnvironmentNoize
+// p -> RealValueToPreviousRealValue
+// m -> MeasuredToRealValue
+
+// s -> State
+// c -> Covariance
+
+// :in -> input
+// :out -> output

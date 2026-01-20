@@ -1,0 +1,83 @@
+
+{
+    "title": "Enhancers",
+    "summary": "Enhancers are devices that can attach to a generator and provide boosts to the generation of power. Currently, only generator units are affected by enhancers.",
+    "tiers": [
+        {
+            "name": "Tier 1 enhancer",
+            "size": "96 x 96 x 48 cm",
+            "mass": 781.7,
+            "volume": 80.84,
+            "corrosionResistance": 615,
+            "composition": {
+                "charodium": "25%",
+                "exorium": "25%",
+                "bastium": "20%",
+                "vokarium": "15%",
+                "karnite": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Tier 2 enhancer",
+            "size": "96 x 96 x 48 cm",
+            "mass": 1135.7,
+            "volume": 129.35,
+            "corrosionResistance": 380,
+            "composition": {
+                "exorium": "22%",
+                "aegisium": "20%",
+                "arkanium": "18%",
+                "kutonium": "18%",
+                "corazium": "12%",
+                "karnite": "10%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Tier 3 enhancer",
+            "size": "96 x 96 x 48 cm",
+            "mass": 1709.8,
+            "volume": 194.74,
+            "corrosionResistance": 445,
+            "composition": {
+                "ymrium": "12%",
+                "kutonium": "14%",
+                "arkanium": "16%",
+                "exorium": "16%",
+                "karnite": "10%",
+                "lukium": "18%",
+                "ukonium": "14%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basic_information": "Enhancers are used to quickly boost the rate of production of electricity in a generator unit by increasing the efficiency with which they utilize fuel, and can be easily turned on and off with YOLOL. However, while a generator unit with an attached and activated enhancer unit will produce significantly more electricity, it will also suffer an exponential increase in heat output. While an enhancer can be used to maximize power output (for as long as the cooling performance can keep up), it can also be used to boost efficiency at lower generation states, allowing the production of power at a comparatively lower fuel cost -- though, this will still generate extra heat. Enhancers affect the generation of heat by adding to the quantity of heat tokens held by the device to which they are attached. It should be noted that, though enhancers increase the heat potential of a generator system, enhancers themselves are unaffected by heat.",
+        "enhancer_effects": {
+            "Tier 1": {
+                "Heat Tokens": "+3",
+                "Electricity Production Tokens": "+1"
+            },
+            "Tier 2": {
+                "Heat Tokens": "+4",
+                "Electricity Production Tokens": "+2"
+            },
+            "Tier 3": {
+                "Heat Tokens": "+5",
+                "Electricity Production Tokens": "+3"
+            }
+        },
+        "electricity_production_tokens": {
+            "1": "+500",
+            "2": "+750",
+            "3": "+1,000"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+z=13 m="        " y=m+m y+=y+y+y y+=y+y+y y+=y+y+y y-=m goto++:.%z+1 
+:i1a1=y+:iL1+y-y :iL1-=:i1a1 :i1b1=y+:iL1+y-y :iL1-=:i1b1 goto++:.%z+1
+:i1c1=y+:iL1+y-y :iL1-=:i1c1 :i1d1=y+:iL1+y-y :iL1-=:i1d1 goto++:.%z+1
+:i1e1=y+:iL1+y-y :iL1-=:i1e1 :i1f1=y+:iL1+y-y :iL1-=:i1f1 goto++:.%z+1
+:i1g1=y+:iL1+y-y :iL1-=:i1g1 :i1h1=y+:iL1+y-y :iL1-=:i1h1 goto++:.%z+1
+:i1a2=y+:iL2+y-y :iL2-=:i1a2 :i1b2=y+:iL2+y-y :iL2-=:i1b2 goto++:.%z+1
+:i1c2=y+:iL2+y-y :iL2-=:i1c2 :i1d2=y+:iL2+y-y :iL2-=:i1d2 goto++:.%z+1
+:i1e2=y+:iL2+y-y :iL2-=:i1e2 :i1f2=y+:iL2+y-y :iL2-=:i1f2 goto++:.%z+1
+:i1g2=y+:iL2+y-y :iL2-=:i1g2 :i1h2=y+:iL2+y-y :iL2-=:i1h2 goto++:.%z+1
+:i1a3=y+:iL3+y-y :iL3-=:i1a3 :i1b3=y+:iL3+y-y :iL3-=:i1b3 goto++:.%z+1
+:i1c3=y+:iL3+y-y :iL3-=:i1c3 :i1d3=y+:iL3+y-y :iL3-=:i1d3 goto++:.%z+1
+:i1e3=y+:iL3+y-y :iL3-=:i1e3 :i1f3=y+:iL3+y-y :iL3-=:i1f3 goto++:.%z+1
+:i1g3=y+:iL3+y-y :iL3-=:i1g3 :i1h3=y+:iL3+y-y :iL3-=:i1h3 goto++:.%z+1
+goto++:.%z+1 //iL#=icon layer #, i#(a-h)#=split icon #, y=1016chars

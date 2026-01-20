@@ -1,0 +1,37 @@
+
+{
+    "title": "Tractor Beam",
+    "summary": "Tractor beams grab objects that their beams hit. They are most commonly found in cargo spaceships as they enable the transportation of heavy cargo. The beam drags the attached object close to the tractor beam base, orientating the object according to the nozzle of the beam.",
+    "tiers": [
+        {
+            "name": "Tractor Beam",
+            "size": "216 x 96 x 72 cm",
+            "mass": 5645,
+            "volume": 567.31,
+            "corrosionResistance": 320,
+            "composition": {},
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basicInformation": [
+            "The device requires power to work. The amount of power needed is determined by the beam length, device state, and force applied when moving objects.",
+            "The further and the heavier the objects are, the more power the tractor beam needs to be able to move them.",
+            "If power is cut out, the object will stop moving but it will be held in place. This is a safety feature to prevent objects from drifting away, causing possible damage in interiors, such as factories and ships.",
+            "Tractor beams are commonly controlled with buttons and levers. Buttons toggle the power on and off. Levers control the beam length, rotation and such.",
+            "In automated factories, the tractor beams are generally connected to a mover.",
+            "Endoskeletons can be moved by a tractor beam, but can easily escape.",
+            "Cargo lock beam locks object entirely if hits it from 3 sides and small. Tractor beam, meanwhile, will never lock an object entirely and used to transport something. Also, as stated above (but will serve as a reminder here), tractor beam can actually manipulate with its target, unlike Cargo lock Beam."
+        ],
+        "assembly": [
+            "A tractor beam needs to be attached to several objects to function:",
+            "Utility Tool Body which needs equipped with 2 Utility Tool & Rail Cannon Capacitors",
+            "A weapon mount: Either a Turret Cradle, Small Turntable Mount 2, or Fixed Weapon Mount 2 will work",
+            "Note that the small turntable mount will require a matching turntable",
+            "Device Hardpoint",
+            "The hardpoint needs connected to power via Cable or Duct."
+        ]
+    }
+}

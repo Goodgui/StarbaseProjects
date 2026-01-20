@@ -1,0 +1,25 @@
+
+{
+    "title": "Exorium Processing Unit, Top&Bottom Structure",
+    "summary": "Top/Bottom structure for exorium processing unit. 2 top/bottom structures, together with 2 end covers, 2 side structures and 4 side covers, are required to complete the outer shell of the processing unit.",
+    "tiers": [
+        {
+            "name": "Exorium Processing Unit, Top&Bottom Structure",
+            "size": "576 x 204 x 72 cm",
+            "mass": 16948.74,
+            "volume": 1930.38,
+            "corrosionResistance": 480,
+            "composition": {
+                "ymrium": "5%",
+                "lukium": "45%",
+                "charodium": "20%",
+                "kutonium": "15%",
+                "aegisium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

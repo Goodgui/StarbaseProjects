@@ -1,0 +1,52 @@
+
+{
+    "title": "Gas Converter",
+    "summary": "The gas converter is a device that handles the ingest of propellant, and prepares it for burning in the combustion chamber of a thruster.",
+    "tiers": [
+        {
+            "name": "Tier 1 gas converter",
+            "size": "60 x 36 x 36 cm",
+            "mass": 202.6,
+            "volume": 20.36,
+            "corrosionResistance": 420,
+            "composition": {
+                "bastium": "40%",
+                "vokarium": "60%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Tier 2 gas converter",
+            "size": "60 x 36 x 36 cm",
+            "mass": 202.6,
+            "volume": 20.36,
+            "corrosionResistance": 500,
+            "composition": {
+                "aegisium": "20%",
+                "bastium": "30%",
+                "vokarium": "50%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        },
+        {
+            "name": "Tier 3 gas converter",
+            "size": "60 x 36 x 36 cm",
+            "mass": 202.6,
+            "volume": 20.36,
+            "corrosionResistance": 510,
+            "composition": {
+                "aegisium": "50%",
+                "bastium": "30%",
+                "xhalium": "20%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

@@ -1,0 +1,30 @@
+
+{
+  "title": "Mounted Weapon Body",
+  "summary": "The mounted weapon body is the core component of all mounted weapons, and is what the barrel, ammo struct, and mount are bolted to. It can store a limited amount of energy, and performs the conversion from network power to local power.",
+  "tiers": [
+    {
+      "name": "Mounted Weapon Body",
+      "size": "96 x 48 x 84 cm",
+      "mass": 1430.7,
+      "volume": 143.79,
+      "corrosionResistance": 470,
+      "composition": {
+        "aegisium": "30%",
+        "bastium": "15%",
+        "charodium": "35%",
+        "vokarium": "20%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "energyCapacity",
+          "description": "The amount of energy the device can store",
+          "range": "5,000"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

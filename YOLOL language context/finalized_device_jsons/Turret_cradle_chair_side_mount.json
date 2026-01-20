@@ -1,0 +1,21 @@
+
+{
+    "title": "Turret Cradle Chair Side Mount",
+    "summary": "The turret cradle chair side mount is a device used exclusively with advanced turret cradles, and enables a designer to place a pilot chair on the 'ear' of the cradle. When properly assembled, this device connects the chair to the device network.",
+    "tiers": [
+        {
+            "name": "Turret Cradle Chair Side Mount",
+            "size": "96 x 96 x 96 cm",
+            "mass": 745.9,
+            "volume": 74.96,
+            "corrosionResistance": 300,
+            "composition": {
+                "bastium": "100%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

@@ -1,0 +1,78 @@
+
+{
+    "title": "YOLOL Chip",
+    "summary": "The YOLOL chip is a movable container for programmed scripts. Scripts can be edited via the physical chip interface directly, or by using the universal tool. The chip must be placed in a reader, such as the chip socket or device rack, in order to function.",
+    "tiers": [
+        {
+            "name": "YOLOL chip (basic)",
+            "size": "42 x 28 x 3 cm",
+            "mass": 25.1,
+            "volume": 2.52,
+            "corrosionResistance": 460,
+            "composition": {
+                "ajatite": "45%",
+                "bastium": "20%",
+                "vokarium": "35%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ChipWait",
+                    "description": "Controls script execution. Negative values mean execution is paused, zero means script is being executed, and positive values mean execution will continue after the amount of line runs have passed that are equal to the value.",
+                    "range": "Numeric, any"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "YOLOL chip (adv.)",
+            "size": "42 x 28 x 3 cm",
+            "mass": 25.1,
+            "volume": 2.52,
+            "corrosionResistance": 514,
+            "composition": {
+                "bastium": "20.04%",
+                "ajatite": "41.98%",
+                "arkanium": "17.98%",
+                "vokarium": "10%",
+                "karnite": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ChipWait",
+                    "description": "Controls script execution. Negative values mean execution is paused, zero means script is being executed, and positive values mean execution will continue after the amount of line runs have passed that are equal to the value.",
+                    "range": "Numeric, any"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "YOLOL chip (pro.)",
+            "size": "42 x 28 x 3 cm",
+            "mass": 25.1,
+            "volume": 2.52,
+            "corrosionResistance": 306,
+            "composition": {
+                "bastium": "12.06%",
+                "ajatite": "7.98%",
+                "xhalium": "50%",
+                "corazium": "15%",
+                "vokarium": "7.98%",
+                "karnite": "6.98%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ChipWait",
+                    "description": "Controls script execution. Negative values mean execution is paused, zero means script is being executed, and positive values mean execution will continue after the amount of line runs have passed that are equal to the value.",
+                    "range": "Numeric, any"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "Basic information": "The YOLOL chip can interact with any connected device networks when placed inside a chip slot. This interaction is done with a specific script.\n\nHow the programmable chips work:\n* The chip executes a single line of the script per configured time interval.\n* The chip has play and pause buttons, and screen lock and unlock buttons. The chips are locked by default, and are opened by sliding down the lock icon on the screen.\n* The chip must be placed into a chip socket, which is connected to a power source and to a data network.\n* The chip can hold 20 lines of code. One line in the chip can hold a total of 70 characters of code.\n* NOTE! The available operators and commands may be limited by the type of chip. Basic chips have a limited selection of functions while more advanced ones can perform more complex operations natively."
+    }
+}

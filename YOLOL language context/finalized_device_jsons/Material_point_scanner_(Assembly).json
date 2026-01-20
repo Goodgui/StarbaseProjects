@@ -1,0 +1,49 @@
+
+{
+  "title": "Material Point Scanner",
+  "summary": "The material point scanner provides information about the materials an object contains.",
+  "tiers": [
+    {
+      "name": "Material point scanner",
+      "size": "204 x 96 x 72 cm",
+      "mass": 11147,
+      "volume": 1130.12,
+      "corrosionResistance": 308,
+      "composition": {},
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ScanResults",
+          "description": "Holds the results of the scanning operation",
+          "range": "Integer"
+        },
+        {
+          "name": "Material",
+          "description": "Indicates the material detected in the scan",
+          "range": "String"
+        },
+        {
+          "name": "Volume",
+          "description": "Shows the volume of the detected material",
+          "range": "Float"
+        },
+        {
+          "name": "Index",
+          "description": "Used to cycle through materials in a scanned object",
+          "range": "Integer"
+        }
+      ],
+      "other": {
+        "function": "Identifies materials",
+        "size_cm": "204 x 96 x 72 cm",
+        "mass_kg": 11147,
+        "volume_m3": 1130.12,
+        "corrosionResistance": 308,
+        "electricInput": "~300 e/s"
+      }
+    }
+  ],
+  "other": {
+    "basic_information": "The material scanner casts a ray 100 meters long. If an object is detected within this range, it will update the 'ScanResults', 'Material', and 'Volume' devicefields. If an object contains more than one material, the user can change the 'Index' device field to page through the returned results. These fields will not update until a new object is scanned. The fields can only be read from a Text Panel if it is written manually by Yolol. Example code execution to manually read and write the results would be: :Material=:SMaterial :Volume=:SVolume goto1 where :Material and :Volume are the names of text panels, and where :SVolume and :SMaterial are the renamed 'Volume' and 'Material' fields on the Point Scanner. Index must be set to '1' and ScanResults set to 2."
+  }
+}

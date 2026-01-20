@@ -1,0 +1,76 @@
+
+{
+  "title": "Alloy Furnace",
+  "summary": "The Alloy furnace is a crafting device used to create alloys. There are two types of alloy furnaces, one for asteroid belts and one for atmospheres of moons. Each alloy has specific requirements for the type of belt or atmosphere they need to be crafted in. To function, the alloy furnace needs to accumulate crafting charges. Each charge costs 1,000,000 electricity, and the furnace can store up to 100 charges. Each charge allows you to craft 1 stack of an alloy compatible with the current atmosphere.",
+  "tiers": [
+    {
+      "name": "Belt",
+      "size": "288 x 216 x 144 cm",
+      "mass": 42421.74,
+      "volume": 3827.47,
+      "corrosionResistance": 504,
+      "composition": {
+        "aegisium": "16%",
+        "bastium": "10%",
+        "lukium": "14%",
+        "vokarium": "22%",
+        "ymrium": "38%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "FurnaceChargingLimit",
+          "description": "Percentage value of electricity charge of the furnace",
+          "range": "0 - 100"
+        },
+        {
+          "name": "FurnaceChargingRate",
+          "description": "Current rate in percent",
+          "range": "0 - 100"
+        },
+        {
+          "name": "StoredCharges",
+          "description": "How many alloy crafting orders you can currently queue",
+          "range": "0 - MaxCharges"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Moon",
+      "size": "288 x 216 x 144 cm",
+      "mass": 43090.91,
+      "volume": 3888.86,
+      "corrosionResistance": 504,
+      "composition": {
+        "aegisium": "16%",
+        "bastium": "10%",
+        "lukium": "14%",
+        "vokarium": "22%",
+        "ymrium": "38%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "FurnaceChargingLimit",
+          "description": "Percentage value of electricity charge of the furnace",
+          "range": "0 - 100"
+        },
+        {
+          "name": "FurnaceChargingRate",
+          "description": "Current rate in percent",
+          "range": "0 - 100"
+        },
+        {
+          "name": "StoredCharges",
+          "description": "How many alloy crafting orders you can currently queue",
+          "range": "0 - MaxCharges"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "desc": "Charge accumulation speed can be adjusted from Furnace UI or device fields. Alloy furnace can be attached to a resource network to boost the charge accumulation speed. The internal electricity plant of the furnace produces 3,000 electricity per second when a fuel rod is attached to it. Alloy furnace supports both Tier 1 and Tier 2 fuel rods."
+  }
+}

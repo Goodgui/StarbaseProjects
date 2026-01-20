@@ -1,0 +1,48 @@
+
+{
+  "title": "Laser Designator",
+  "summary": "The Laser Designator is a device used primarily in combination with torpedos to guide them towards a target.",
+  "tiers": [
+    {
+      "name": "Laser Designator",
+      "size": "132 x 84 x 36 cm",
+      "mass": 2538,
+      "volume": 255,
+      "corrosionResistance": 370,
+      "composition": {},
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "Active",
+          "description": "Turns the laser designator on/off",
+          "range": "0 - 1"
+        },
+        {
+          "name": "LaserLength",
+          "description": "The maximum length of the beam. Measured in meters.",
+          "range": "0 - 1000"
+        },
+        {
+          "name": "IdentifierId",
+          "description": "What torpedo laser sensors connect to when IdentifierId is the same. Both strings and numbers can be used.",
+          "range": ""
+        },
+        {
+          "name": "TargetFound",
+          "description": "1 if the designator is hitting a surface, otherwise 0.",
+          "range": "0 - 1"
+        }
+      ],
+      "other": {
+        "Basic information": [
+          "Laser Designators need to hit a target in order for the torpedo laser sensor to update their fields.",
+          "The Laser Designator fits into the utility tool body 2 only.",
+          "Currently the Laser Designator functions without a power supply.",
+          "Connecting the Laser Designator to a power source will randomly reset its active field to 0.",
+          "A torpedo linked to a Laser Designator can use the acquired field information to guide itself towards the tip of the laser using YOLOL."
+        ]
+      }
+    }
+  ],
+  "other": {}
+}

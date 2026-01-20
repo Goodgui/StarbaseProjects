@@ -1,0 +1,47 @@
+
+{
+  "title": "Cooling Cells",
+  "summary": "Cooling cells are devices used in cooling racks to supply a Generator with fresh coolant, which it regenerates passively. The passive regeneration can be improved in a Recharge rack.",
+  "tiers": [
+    {
+      "name": "",
+      "size": "48 x 24 x 48 cm",
+      "mass": 251.7,
+      "volume": 29.27,
+      "corrosionResistance": 300,
+      "composition": {
+        "bastium": "100%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "CoolantPriority",
+          "description": "Cells with a higher priority get used up first and refilled last",
+          "range": "integer"
+        },
+        {
+          "name": "StoredCoolant",
+          "description": "Current amount of coolant in this cooling cell",
+          "range": "0 - MaxCoolant"
+        },
+        {
+          "name": "MaxCoolant",
+          "description": "Maximum amount of coolant that can be stored in the cooling cell",
+          "range": "10000"
+        }
+      ],
+      "other": {
+        "coolantCapacity": "10,000",
+        "coolantRefresh": "1/s 15/s in a Recharge rack",
+        "heatDissipation": "Up to 25,000 per second"
+      }
+    }
+  ],
+  "other": {
+    "Basic Use": [
+      "Put in a Cooling rack it allows the cooling rack to cool the attached Generator Assembly.",
+      "Put in a Coolant recharge rack it regenerates coolant faster at the cost of electricity, but does not contribute to heat removal.",
+      "Note as the coolant cell regenerates coolant by itself you can craft an empty cell, circumventing the Nhurgite cost."
+    ]
+  }
+}

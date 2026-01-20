@@ -1,0 +1,43 @@
+
+{
+  "title": "Coolant Recharge Rack",
+  "summary": "Coolant recharge racks are used to recharge expired coolant cells.",
+  "tiers": [
+    {
+      "name": "Coolant Recharge Rack",
+      "size": "72 x 72 x 36 cm",
+      "mass": 823.67,
+      "volume": 85.44,
+      "corrosionResistance": 630,
+      "composition": {
+        "aegisium": "60%",
+        "bastium": "25%",
+        "vokarium": "15%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "CoolantRechargeRateLimit",
+          "description": "Upper limit for conversion rate for this recharge rack",
+          "range": "0 - 100"
+        },
+        {
+          "name": "CoolantRechargeRate",
+          "description": "Current conversion rate for this recharge rack.",
+          "range": "0 - 100"
+        }
+      ],
+      "other": {
+        "electricIn": "100 per second",
+        "coolantRefresh": "15 per second",
+        "deviceInterfaces": 1
+      }
+    }
+  ],
+  "other": {
+    "Basic Usage": [
+      "Recycles used (hot) coolant from coolant cells that are placed inside it back into usable (cold) coolant.",
+      "Mounted on a hardpoint, not the generator."
+    ]
+  }
+}

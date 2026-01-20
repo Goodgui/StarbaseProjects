@@ -1,0 +1,20 @@
+hs=3600 ms=60 a=1000 b=4.9 z="--:--" y=36000 h="h " //b = time comp
+P1=(:GasNetworkStoredResource) F1=(:FuelChamberFuel) pa5=pa4 fa5=fa4
+P2=(:GasNetworkStoredResource) F2=(:FuelChamberFuel) pa4=pa3 fa4=fa3
+P3=(:GasNetworkStoredResource) F3=(:FuelChamberFuel) pa3=pa2 fa3=fa2
+P4=(:GasNetworkStoredResource) F4=(:FuelChamberFuel) pa2=pa1 fa2=fa1
+P5=(:GasNetworkStoredResource) F5=(:FuelChamberFuel)
+pd1=(P1-P2) pd2=(P2-P3) pd3=(P3-P4) pd4=(P4-P5) pt=(p1+p2+p3+p4+p5)/5
+fd1=(F1-F2) fd2=(F2-F3) fd3=(F3-F4) fd4=(F4-F5) ft=(f1+f2+f3+f4+f5)/5
+pa1=(pd1+pd2+pd3+pd4)/4 fa1=(fd1+fd2+fd3+fd4)/4
+pRate=(pa5+pa4+pa3+pa2+pa1)/5*b pSec=(pt/pRate) pMin=pSec%hs/ms/a*a
+fRate=(fa5+fa4+fa3+fa2+fa1)/5*b fSec=(ft/fRate) fMin=fSec%hs/ms/a*a
+ifpSec>y OR PSec<1then pTime=z else pTime=(pSec/hs/a*a)+h+pMin+"m"end
+iffSec<1then fTime=z else fTime=(fSec/hs/a*a)+h+fMin+"m"end
+::FuelTimes="\n Propellant\n "+pTime + "\n\n Fuelrods\n "+fTime goto2
+
+// Long average fuel time script
+// Textpanel should be named exactly ":FuelTimes"
+//
+// Version 1.1
+// Created by Goodgu 06/14/2024

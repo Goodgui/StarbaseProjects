@@ -1,0 +1,23 @@
+
+{
+    "title": "Plasma Thruster Capacitor Struct",
+    "summary": "The plasma thruster capacitor struct is a device that mounts capacitors to the plasma thruster. Two of them are required for the proper construction of a plasma thruster, bolted around the core module of the thruster.",
+    "tiers": [
+        {
+            "name": "Plasma Thruster Capacitor Struct",
+            "size": "576 x 72 x 204 cm",
+            "mass": 23683.4,
+            "volume": 2530.28,
+            "corrosionResistance": 365,
+            "composition": {
+                "arkanium": "10%",
+                "kutonium": "55%",
+                "vokarium": "35%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

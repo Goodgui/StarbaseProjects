@@ -1,0 +1,33 @@
+
+{
+  "title": "Information Screen",
+  "summary": "Currently unavailable in game<br>Programmable information screens are a way to leave a visible message for the universe.<br>Programmable information screens take a string variable, which is then displayed on the panels.<br>The displayed content can be set and modified by accessing the information screen's InfoScreenContent field with the universal tool or YOLOL.",
+  "tiers": [
+    {
+      "name": "Information Screen",
+      "size": null,
+      "mass": null,
+      "volume": null,
+      "corrosionResistance": null,
+      "composition": {},
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "InfoScreenContent",
+          "description": "Input string which will be displayed on the screen",
+          "range": "364 mark string"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "Information screens require power.": true,
+    "Information screens have a cable socket on the backside.": true,
+    "Content displayed on the information screens is automatically word wrapped.": true,
+    "The content is cut at the 364th character, as the character limit is reached.": true,
+    "Total characters in panel": 364,
+    "Lines per panel": 14,
+    "Characters per line": 26
+  }
+}

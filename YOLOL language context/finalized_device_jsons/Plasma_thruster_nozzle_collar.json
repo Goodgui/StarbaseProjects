@@ -1,0 +1,25 @@
+
+{
+  "title": "Plasma Thruster Nozzle Collar",
+  "summary": "The plasma thruster nozzle collar is a component of the plasma thruster that goes between the frame and the superconductor assembly. Two of these are required for a properly assembled plasma thruster.",
+  "tiers": [
+    {
+      "name": "Plasma Thruster Nozzle Collar",
+      "size": "540 x 310 x 144 cm",
+      "mass": 36809.5,
+      "volume": 3932.64,
+      "corrosionResistance": 470,
+      "composition": {
+        "aegisium": "10%",
+        "arkanium": "30%",
+        "charodium": "30%",
+        "kutonium": "15%",
+        "ymrium": "15%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

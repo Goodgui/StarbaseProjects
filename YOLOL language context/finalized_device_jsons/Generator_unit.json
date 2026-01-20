@@ -1,0 +1,179 @@
+
+{
+    "title": "Generator Unit",
+    "summary": "Generators are one of the most important parts of a spaceship, as they convert fuel into electrical energy in an efficient process. They are extremely modular, and can be configured into complexes of many different shapes and sizes - however, for each adjacent generator, the heat output is also increased.",
+    "tiers": [
+        {
+            "name": "Tier 1 generator",
+            "size": "96 x 96 x 96 cm",
+            "mass": 4625.7,
+            "volume": 464.89,
+            "corrosionResistance": 385,
+            "composition": {
+                "vokarium": "15%",
+                "bastium": "20%",
+                "ajatite": "40%",
+                "charodium": "25%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ElectricityProduction",
+                    "description": "Amount of electricity the generator unit is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "HeatProduction",
+                    "description": "Amount of heat the generator unit is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "GeneratorUnitRateLimit",
+                    "description": "Upper limit for conversion rate for this generator unit",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "GeneratorUnitRate",
+                    "description": "Current conversion rate for this generator unit, expressed as a percentage.",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "GeneratorUnitStoredHeat",
+                    "description": "Amount of heat currently stored in the generator unit",
+                    "range": "0 - 1500"
+                },
+                {
+                    "name": "GeneratorUnitMaxStoredHeat",
+                    "description": "Maximum amount of heat that can be stored in the generator unit",
+                    "range": "1500"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Tier 2 generator",
+            "size": "96 x 96 x 96 cm",
+            "mass": 4495.5,
+            "volume": 464.89,
+            "corrosionResistance": 395,
+            "composition": {
+                "charodium": "50%",
+                "aegisium": "15%",
+                "vokarium": "15%",
+                "ajatite": "20%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ElectricityProduction",
+                    "description": "Amount of electricity the generator unit is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "HeatProduction",
+                    "description": "Amount of heat the generator unit is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "GeneratorUnitRateLimit",
+                    "description": "Upper limit for conversion rate for this generator unit",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "GeneratorUnitRate",
+                    "description": "Current conversion rate for this generator unit, expressed as a percentage.",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "GeneratorUnitStoredHeat",
+                    "description": "Amount of heat currently stored in the generator unit",
+                    "range": "0 - 1500"
+                },
+                {
+                    "name": "GeneratorUnitMaxStoredHeat",
+                    "description": "Maximum amount of heat that can be stored in the generator unit",
+                    "range": "1500"
+                }
+            ],
+            "other": {}
+        },
+        {
+            "name": "Tier 3 generator",
+            "size": "96 x 96 x 96 cm",
+            "mass": 4081.7,
+            "volume": 464.89,
+            "corrosionResistance": 535,
+            "composition": {
+                "charodium": "15%",
+                "lukium": "10%",
+                "ymrium": "20%",
+                "arkanium": "40%",
+                "bastium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "ElectricityProduction",
+                    "description": "Amount of electricity the generator unit is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "HeatProduction",
+                    "description": "Amount of heat the generator unit is currently producing per second",
+                    "range": "0 -"
+                },
+                {
+                    "name": "GeneratorUnitRateLimit",
+                    "description": "Upper limit for conversion rate for this generator unit",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "GeneratorUnitRate",
+                    "description": "Current conversion rate for this generator unit, expressed as a percentage.",
+                    "range": "0 - 100"
+                },
+                {
+                    "name": "GeneratorUnitStoredHeat",
+                    "description": "Amount of heat currently stored in the generator unit",
+                    "range": "0 - 1500"
+                },
+                {
+                    "name": "GeneratorUnitMaxStoredHeat",
+                    "description": "Maximum amount of heat that can be stored in the generator unit",
+                    "range": "1500"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basic_usage": [
+            {
+                "note": "Tier 1 generator parts are not compatible with Tier 2 or 3.",
+                "compatibility": "Tier 2 and tier 3 parts are compatible."
+            },
+            {
+                "process": "Receives Processed Fuel from the fuel chamber and converts it to Power.",
+                "heat": "This process also generates Heat."
+            },
+            {
+                "note": "The generators will constantly consume Processed fuel, wasting excess Power unless their ConversionRateLimit is modified via YOLOL."
+            },
+            {
+                "connectors": "There are six connectors, one on each side.",
+                "modules": "Other modules can be attached to the connectors."
+            },
+            {
+                "heat_production": "Generators produce heat proportional to their unit rate.",
+                "adjacent_effect": "For every adjacent generator unit or fuel chamber, extra heat will be generated."
+            },
+            {
+                "electric_output": "T1 and T2 units produce 1000 units of electricity per second, if enough fuel is available, T3 units can produce 1250 units of electricity per second.",
+                "fuel_rod_support": "One fuel rod can support three generator units, or 3000 (3750 for T3) units of electricity per second, without enhancement."
+            },
+            {
+                "enhancement": "An enhanced generator unit will generate more power. See enhancers for more info."
+            }
+        ]
+    }
+}

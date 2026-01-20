@@ -1,0 +1,20 @@
+turtle=10 goto3
+turtle=:turtie :turtie=100 :tcol=3 IF turtle>99 then turtle=10 end
+:Roll+=:Rbpr :nroll=-:roll :turtie+=:Tbpr goto3+:turtle*2
+
+:turtie=turtle :tcol=4
+:Roll+=:Rbpr :nroll=-:roll :turtie+=:Tbpr goto2+:turtle*4
+
+
+
+
+
+
+
+
+
+
+
+
+// Version 1.1
+// Created by Goodgu 06/14/2024

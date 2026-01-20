@@ -1,0 +1,40 @@
+
+{
+    "title": "Pipe Socket Board",
+    "summary": "The pipe socket board provides a generator with access to the pipe network. This is an important step in connecting a radiator to the generator. It should be noted that cube heatsinks attached directly to the generator can also be used for pipe connection.",
+    "tiers": [
+        {
+            "name": "Pipe Socket Board",
+            "size": "96 x 96 x 48 cm",
+            "mass": 731.23,
+            "volume": 73.49,
+            "corrosionResistance": 335,
+            "composition": {
+                "bastium": "45%",
+                "charodium": "25%",
+                "vokarium": "30%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "Sockets",
+                    "description": "Number of sockets available for connections",
+                    "range": "4"
+                },
+                {
+                    "name": "Mod Interfaces",
+                    "description": "Number of modification interfaces",
+                    "range": "1"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {
+        "basicUsage": [
+            "Allows for transfer of heat between generator, heatsinks, and radiators.",
+            "Can distribute a maximum of 100,000 Heat per second.",
+            "Connects pipes."
+        ]
+    }
+}

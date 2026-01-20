@@ -1,0 +1,20 @@
+a=1000 b="     Range Find" c="   Asteroid Avoid" e=10
+IF :avoid then :AV2=0 :Ablk=0 :Acol=0 end :AVD=b goto2+(:Cruise<1)
+IF :avoid==0 then :AV2=0 :AVD=c goto2+(:Cruise<1) end :AV2=1 :AVD=c
+d=(:RFD<a) :fcuUpDown=d*e*:avoid*:spd :Ablk=0 :Acol=2+2*d goto3+:avoid
+goto2+(:Cruise<1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Version 1.0
+// Created by Goodgu 06/14/2024

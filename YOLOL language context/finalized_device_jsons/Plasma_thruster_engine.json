@@ -1,0 +1,26 @@
+
+{
+  "title": "Plasma Thruster Engine",
+  "summary": "The plasma thruster engine is one of the components of a plasma thruster that corroborate to produce thrust. A properly assembled plasma thruster requires four of these to function, and they are assembled in 2x2 pattern. The complete 2x2 assembly provides a 20% propellant conversion bonus.",
+  "tiers": [
+    {
+      "name": "Plasma Thruster Engine",
+      "size": "288 x 288 x 156 cm",
+      "mass": 36730.1,
+      "volume": 3924.16,
+      "corrosionResistance": 510,
+      "composition": {
+        "aegisium": "17%",
+        "arkanium": "23%",
+        "charodium": "25%",
+        "kutonium": "5%",
+        "ymrium": "20%",
+        "vokarium": "10%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

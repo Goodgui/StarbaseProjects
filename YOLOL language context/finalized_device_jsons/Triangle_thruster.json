@@ -1,0 +1,61 @@
+
+{
+  "title": "Triangle Thruster",
+  "summary": "Triangle thrusters are a type of thruster. While smaller and less powerful than Box Thrusters, they allow for modular construction of compound thrusters. Triangle thrusters that touch on any of the three sides (excluding the nozzle or Hardpoint) fire as one and share resources (power and propellant). This means that Triangle Thrusters can be stacked to form large single thrusters, however, this comes at the cost of finite control as single thrusters within the group become inaddressable. Important: Renaming connected triangle thrusters into separate groups will not make them fire individually! Instead, it will cause significant scripting issues.",
+  "tiers": [
+    {
+      "name": "Tier 1",
+      "size": "144 x 144 x 144 cm",
+      "mass": 11512.05,
+      "volume": 1156.99,
+      "corrosionResistance": 350,
+      "composition": {},
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "electricIn": "96.2 e/s",
+        "propellantIn": "27.864 p/s",
+        "thrust": "300,000",
+        "body": "240000",
+        "nozzle": "60000"
+      }
+    },
+    {
+      "name": "Tier 2",
+      "size": "144 x 144 x 144 cm",
+      "mass": 11512.05,
+      "volume": 1156.99,
+      "corrosionResistance": 350,
+      "composition": {},
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "electricIn": "84.1 e/s",
+        "propellantIn": "24.369 p/s",
+        "thrust": "330,000",
+        "body": "264000",
+        "nozzle": "66000"
+      }
+    },
+    {
+      "name": "Tier 3",
+      "size": "144 x 144 x 144 cm",
+      "mass": 11512.05,
+      "volume": 1156.99,
+      "corrosionResistance": 350,
+      "composition": {},
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "electricIn": "136.1 e/s",
+        "propellantIn": "35.239 p/s",
+        "thrust": "390,000",
+        "body": "312000",
+        "nozzle": "78000"
+      }
+    }
+  ],
+  "other": {
+    "basic_information": "Triangle thrusters are composed of five distinct components: The body, which houses the other components and provides convenient mounting surfaces. The body also holds two of the modular ports. The chamber, which burns propellant to produce thrust. The chamber holds the final modular port. The nozzle, which channels the exhaust out of the chamber (thus producing thrust). Any tier of nozzle is compatible with any tier of body. The electricity converter, which converts power from generators and batteries into power usable by the thruster. Any tier of electricity converter is compatible with any tier of body. The propellant converter, which prepares propellant to be burnt. Any tier of propellant converter is compatible with any tier of body. Despite their relatively low thrust power per unit, the modularity and ease-of-use that triangle thrusters offer is unmatched, though one does need to be careful to properly protect grouped thrusters as the destruction of just a few units can cause a total disruption of the entire thruster bank. 2 triangle thrusters exceed the amount of thrust from a single box thruster while saving on space, so they are common on cheap short range shuttles or as part of the main thrust on massive freighters where propellant is not a concern."
+  }
+}

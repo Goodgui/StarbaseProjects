@@ -1,0 +1,36 @@
+
+{
+  "title": "Exorium Processing Unit Core",
+  "summary": "Core of the exorium processing unit, positioned inside the outer shell. Turns liquid exorium into processed fuel usable by large generators.",
+  "tiers": [
+    {
+      "name": "Exorium Processing Unit Core",
+      "size": "576 x 576 x 576 cm",
+      "mass": 24302.25,
+      "volume": 2767.91,
+      "corrosionResistance": 676,
+      "composition": {
+        "ymrium": "15%",
+        "lukium": "22%",
+        "aegisium": "28%",
+        "corazium": "20%",
+        "arkanium": "15%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ProcessingUnitRateLimit",
+          "description": "Upper limit for conversion rate for this processor",
+          "range": "0 - 100"
+        },
+        {
+          "name": "ProcessingUnitRate",
+          "description": "Current conversion rate for this processor. Conversion is being performed at 1 conversion * this percentage per second.",
+          "range": "0 - 100"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

@@ -1,0 +1,25 @@
+
+{
+  "title": "Plasma Thruster Capacitor",
+  "summary": "The plasma thruster capacitor is a device that mounts to the capacitor struct of a plasma thruster. They store vast amounts of charge, and four of them are required for a properly assembled plasma thruster.",
+  "tiers": [
+    {
+      "name": "Plasma Thruster Capacitor",
+      "size": "156 x 168 x 132 cm",
+      "mass": 11967.3,
+      "volume": 1278.56,
+      "corrosionResistance": 668,
+      "composition": {
+        "aegisium": "26%",
+        "arkanium": "25%",
+        "corazium": "15%",
+        "kutonium": "5%",
+        "vokarium": "29%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

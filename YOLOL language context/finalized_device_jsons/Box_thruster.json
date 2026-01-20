@@ -1,0 +1,62 @@
+
+{
+    "title": "Box Thruster",
+    "summary": "Box thrusters are a type of thruster that produce significantly more thrust than triangle thrusters, at the expense of nearly double the electricity intake. They are most commonly found working as the main thrusters of civilian ships.",
+    "tiers": [
+        {
+            "name": "Tier 1",
+            "size": "360 x 96 x 144 cm",
+            "mass": 18878.53,
+            "volume": 1897.34,
+            "corrosionResistance": 350,
+            "composition": {},
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "electricIn": "210 e/s",
+                "propellantIn": "30.96 p/s",
+                "thrust": "500,000"
+            }
+        },
+        {
+            "name": "Tier 2",
+            "size": "360 x 96 x 144 cm",
+            "mass": 18878.53,
+            "volume": 1897.34,
+            "corrosionResistance": 350,
+            "composition": {},
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "electricIn": "183.6 e/s",
+                "propellantIn": "26.966 p/s",
+                "thrust": "550,000"
+            }
+        },
+        {
+            "name": "Tier 3",
+            "size": "360 x 96 x 144 cm",
+            "mass": 18878.53,
+            "volume": 1897.34,
+            "corrosionResistance": 350,
+            "composition": {},
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "electricIn": "297 e/s",
+                "propellantIn": "39.154 p/s",
+                "thrust": "650,000"
+            }
+        }
+    ],
+    "other": {
+        "components": [
+            "Box thruster body",
+            "Box thruster combustion chamber",
+            "Box thruster nozzle",
+            "Thruster electricity converter",
+            "Thruster gas converter"
+        ],
+        "note": "Box thrusters do not have a resource-sharing port and cannot be placed adjacent to one another in order to share power or propellant."
+    }
+}

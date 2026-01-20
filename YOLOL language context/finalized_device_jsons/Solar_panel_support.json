@@ -1,0 +1,24 @@
+
+{
+    "title": "Solar Panel Support",
+    "summary": "Solar panel supports are devices which can be used to support solar panels and connect them to a network. They include 2 sockets on opposite sides, but can also be mounted directly to a turntable to attach to the network without the use of cables.",
+    "tiers": [
+        {
+            "name": "Solar Panel Support",
+            "size": "144 x 108 x 144 cm",
+            "mass": 2008.9,
+            "volume": 201.9,
+            "corrosionResistance": 350,
+            "composition": {
+                "bastium": "75%",
+                "vokarium": "25%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "sockets": 4
+            }
+        }
+    ],
+    "other": {}
+}

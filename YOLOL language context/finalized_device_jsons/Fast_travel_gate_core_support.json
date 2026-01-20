@@ -1,0 +1,22 @@
+
+{
+  "title": "Fast Travel Gate Core Support",
+  "summary": "The fast travel gate core support accounts for two of the seven components of a properly assembled fast travel gate core. Two are required for the device, and they support the entire device from opposite sides.",
+  "tiers": [
+    {
+      "name": "Fast Travel Gate Core Support",
+      "size": "576 x 288 x 180 cm",
+      "mass": 21968,
+      "volume": 2207.8,
+      "corrosionResistance": 330,
+      "composition": {
+        "bastium": "85%",
+        "vokarium": "15%"
+      },
+      "materials": {},
+      "device_fields": [],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

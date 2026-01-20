@@ -1,0 +1,20 @@
+mp=5 my=5 np=20 ny=20 :mcol=3 goto3
+mp=:pitch my=:yaw :pitch=np :yaw=ny :npitch=-np :nyaw=-ny :mcol=3
+:pitch+=:Pbpr :Yaw+=:Ybpr :npitch=-:pitch :nyaw=-:yaw goto3+:pMod*2
+
+np=:pitch ny=:yaw :pitch=mp :yaw=my :npitch=-mp :nyaw=-my :mcol=4
+:pitch+=:Pbpr :Yaw+=:Ybpr :npitch=-:pitch :nyaw=-:yaw goto2+:Pmod*4
+
+
+
+
+
+
+
+
+
+
+
+
+// Version 1.1
+// Created by Goodgu 06/14/2024

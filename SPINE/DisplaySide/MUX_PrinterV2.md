@@ -1,0 +1,32 @@
+:L=1 :S=:b0 :H=:a0 :T=:c0 :L=2 :S=:e0 :H=:d0 :T=:f0 goto:p1
+:L=1 :S=:b1 :H=:a1 :T=:c1 :L=2 :S=:e1 :H=:d1 :T=:f1 goto:p1
+:L=1 :S=:b2 :H=:a2 :T=:c2 :L=2 :S=:e2 :H=:d2 :T=:f2 goto:p1
+:L=1 :S=:b3 :H=:a3 :T=:c3 :L=2 :S=:e3 :H=:d3 :T=:f3 goto:p1
+:L=1 :S=:b4 :H=:a4 :T=:c4 :L=2 :S=:e4 :H=:d4 :T=:f4 goto:p1
+:L=1 :S=:b5 :H=:a5 :T=:c5 :L=2 :S=:e5 :H=:d5 :T=:f5 goto:p1
+:L=1 :S=:b6 :H=:a6 :T=:c6 :L=2 :S=:e6 :H=:d6 :T=:f6 goto:p1
+:L=1 :S=:b7 :H=:a7 :T=:c7 :L=2 :S=:e7 :H=:d7 :T=:f7 goto:p1
+:L=1 :S=:b8 :H=:a8 :T=:c8 :L=2 :S=:e8 :H=:d8 :T=:f8 goto:p1
+:L=1 :S=:b9 :H=:a9 :T=:c9 :L=2 :S=:e9 :H=:d9 :T=:f9 goto:p1
+
+:L=2 :S=:e0 :H=:d0 :T=:f0 :L=3 :S=:i0 :H=:g0 :T=:j0 goto:p1
+:L=2 :S=:e1 :H=:d1 :T=:f1 :L=3 :S=:i1 :H=:g1 :T=:j1 goto:p1
+:L=2 :S=:e2 :H=:d2 :T=:f2 :L=3 :S=:i2 :H=:g2 :T=:j2 goto:p1
+:L=2 :S=:e3 :H=:d3 :T=:f3 :L=3 :S=:i3 :H=:g3 :T=:j3 goto:p1
+:L=2 :S=:e4 :H=:d4 :T=:f4 :L=3 :S=:i4 :H=:g4 :T=:j4 goto:p1
+:L=2 :S=:e5 :H=:d5 :T=:f5 :L=3 :S=:i5 :H=:g5 :T=:j5 goto:p1
+:L=2 :S=:e6 :H=:d6 :T=:f6 :L=3 :S=:i6 :H=:g6 :T=:j6 goto:p1
+:L=2 :S=:e7 :H=:d7 :T=:f7 :L=3 :S=:i7 :H=:g7 :T=:j7 goto:p1
+:L=2 :S=:e8 :H=:d8 :T=:f8 :L=3 :S=:i8 :H=:g8 :T=:j8 goto:p1
+:L=2 :S=:e9 :H=:d9 :T=:f9 :L=3 :S=:i9 :H=:g9 :T=:j9 goto:p1
+
+:L=3 :S=:i0 :H=:g0 :T=:j0 :L=1 :S=:b0 :H=:a0 :T=:c0 goto:p1
+:L=3 :S=:i1 :H=:g1 :T=:j1 :L=1 :S=:b1 :H=:a1 :T=:c1 goto:p1
+:L=3 :S=:i2 :H=:g2 :T=:j2 :L=1 :S=:b2 :H=:a2 :T=:c2 goto:p1
+:L=3 :S=:i3 :H=:g3 :T=:j3 :L=1 :S=:b3 :H=:a3 :T=:c3 goto:p1
+:L=3 :S=:i4 :H=:g4 :T=:j4 :L=1 :S=:b4 :H=:a4 :T=:c4 goto:p1
+:L=3 :S=:i5 :H=:g5 :T=:j5 :L=1 :S=:b5 :H=:a5 :T=:c5 goto:p1
+:L=3 :S=:i6 :H=:g6 :T=:j6 :L=1 :S=:b6 :H=:a6 :T=:c6 goto:p1
+:L=3 :S=:i7 :H=:g7 :T=:j7 :L=1 :S=:b7 :H=:a7 :T=:c7 goto:p1
+:L=3 :S=:i8 :H=:g8 :T=:j8 :L=1 :S=:b8 :H=:a8 :T=:c8 goto:p1
+:L=3 :S=:i9 :H=:g9 :T=:j9 :L=1 :S=:b9 :H=:a9 :T=:c9 goto:p1

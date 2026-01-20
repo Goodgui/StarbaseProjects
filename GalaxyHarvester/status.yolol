@@ -1,0 +1,20 @@
+a=">SafeZone\n" b=">DangerZone\n"
+IF :insideSafeZone THEN s=a ELSE s=b END
+IF :TransponderActive==1 THEN s+=">Transpnder\n" END
+IF :storedBatteryPower<1000 THEN s+=">Batt Low!\n" END
+IF :GasNetworkStoredResource<1000000 THEN s+=">Prop Low!\n" END
+IF :FuelChamberFuel<50000 THEN s+=">Fuel Low!\n" END
+IF :GeneratorUnitRateLimit==100 THEN s+=">MaxGen\n" END
+IF :AV2 THEN s+=">Avoiding\n" END
+IF :turtle THEN s+=">TurtleMode\n" END
+::ShipState=s goto2
+
+
+
+
+
+
+
+
+// Version 1.0
+// Created by Goodgu 06/14/2024

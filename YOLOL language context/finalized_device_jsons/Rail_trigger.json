@@ -1,0 +1,45 @@
+
+{
+  "title": "Rail Trigger",
+  "summary": "Rail triggers are attached to rails and used to control rail network behavior, either through YOLOL or directly by changing configured values. Rail triggers detect rail movers passing by them.",
+  "tiers": [
+    {
+      "name": "Rail Trigger",
+      "size": "8 x 12 x 1.5 cm",
+      "mass": 4.08,
+      "volume": 0.41,
+      "corrosionResistance": 350,
+      "composition": {
+        "bastium": "60.54%",
+        "kutonium": "9.8%",
+        "tengium": "9.8%",
+        "vokarium": "19.85%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "RailTriggerOutput",
+          "description": "The output field the trigger writes to.",
+          "range": "None"
+        },
+        {
+          "name": "RailTriggerValue",
+          "description": "Value written to RailTriggerOutput when a rail mover passes over.",
+          "range": ""
+        },
+        {
+          "name": "RailTriggerReadMover",
+          "description": "If non-zero, will read the rail mover's RailMoverTriggerValue field and emit that instead of the trigger's RailTriggerValue.",
+          "range": ""
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "basic_information": [
+      "When bolted to a rail, rail triggers will detect rail movers passing by them.",
+      "When a mover passes, the rail trigger sets a single variable to either a predetermined value, or a value read from the triggering mover."
+    ]
+  }
+}

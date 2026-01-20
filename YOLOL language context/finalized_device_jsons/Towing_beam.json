@@ -1,0 +1,45 @@
+
+{
+  "title": "Towing Beam",
+  "summary": "The towing beam is a device that can be used to tow other ships. The towing beam uses power relative to the mass of the ship being towed (5e/s per ton), this mass is also added to the ship's mass, slowing the towing ship, but not adding any stress. Outside of a safezone any ship can be towed, inside a safezone only un-owned ships are able to be towed.",
+  "tiers": [
+    {
+      "name": "Towing Beam",
+      "size": "204 x 72 x 72 cm",
+      "mass": 3198.9,
+      "volume": 395.9,
+      "corrosionResistance": 400,
+      "composition": {
+        "bastium": "10%",
+        "exorium": "25%",
+        "kutonium": "35%",
+        "vokarium": "30%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "TowBeamOnState",
+          "description": "The towing beam turns off when this is set to 0 and on when set to anything else",
+          "range": "0 - 1"
+        },
+        {
+          "name": "TowBeamSearchLength",
+          "description": "The distance the beam will try extend to, and try to grab ships from.",
+          "range": "200"
+        },
+        {
+          "name": "TowBeamStatus",
+          "description": "0 if off, 1 if on, 2 if a ship is being towed.",
+          "range": "0 - 2"
+        },
+        {
+          "name": "LockedMass",
+          "description": "The mass of the towed ship, in kg.",
+          "range": "0 -"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

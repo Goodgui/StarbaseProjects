@@ -1,0 +1,25 @@
+
+{
+    "title": "Plasma Thruster Core",
+    "summary": "The plasma thruster core is the device responsible for generating the thrust force of a plasma thruster, in conjunction with the engines. Just one is required for the proper assembly of a plasma thruster.",
+    "tiers": [
+        {
+            "name": "",
+            "size": "576 x 168 x 204 cm",
+            "mass": 36958.4,
+            "volume": 3948.55,
+            "corrosionResistance": 494,
+            "composition": {
+                "aegisium": "28%",
+                "arkanium": "12%",
+                "charodium": "32%",
+                "kutonium": "10%",
+                "vokarium": "18%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

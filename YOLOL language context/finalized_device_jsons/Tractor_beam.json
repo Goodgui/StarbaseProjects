@@ -1,0 +1,92 @@
+
+{
+  "title": "Tractor Beam",
+  "summary": "The tractor beam is a device that projects a ray which can be used to manipulate the object it touches. They can push, pull, and rotate the object in all directions, and are a useful tool for asteroid haulers.",
+  "tiers": [
+    {
+      "name": "",
+      "size": "132 x 72 x 84 cm",
+      "mass": 1712.8,
+      "volume": 172.14,
+      "corrosionResistance": 475,
+      "composition": {
+        "aegisium": "15%",
+        "bastium": "45%",
+        "exorium": "20%",
+        "vokarium": "20%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "tractorBeamOnState",
+          "description": "Beam on/off",
+          "range": "1 or 0"
+        },
+        {
+          "name": "tractorBeamSoftRelease",
+          "description": "When set to 1, brings the object grabbed by the beam to a stop, then turns off the beam",
+          "range": "1 or 0"
+        },
+        {
+          "name": "tractorBeamSnapToObjects",
+          "description": "When set to 1, tractor beam tries to snap held object to nearby objects",
+          "range": "1 or 0"
+        },
+        {
+          "name": "tractorBeamSearchLength",
+          "description": "Length (meters) of the beam when the beam is not attached to anything. Max range of the beam.",
+          "range": "0-100"
+        },
+        {
+          "name": "tractorBeamForce",
+          "description": "Maximum amount of force the beam will try to apply to grabbed object.",
+          "range": "0-50,000"
+        },
+        {
+          "name": "tractorBeamTorque",
+          "description": "Maximum amount of torque the beam will try to apply to grabbed object.",
+          "range": "0-50,000"
+        },
+        {
+          "name": "tractorBeamPosition",
+          "description": "The distance (meters) the beam tries to move a held object to. Resets on grab, but does not message network / other devices.",
+          "range": "0-100"
+        },
+        {
+          "name": "tractorBeamYaw",
+          "description": "The yaw (degrees) the beam tries to move a held object to, relative to the base. Resets on grab, but does not message network / other devices.",
+          "range": "-"
+        },
+        {
+          "name": "tractorBeamPitch",
+          "description": "The pitch (degrees) the beam tries to move a held object to, relative to the base. Resets on grab, but does not message network / other devices.",
+          "range": "-"
+        },
+        {
+          "name": "tractorBeamRoll",
+          "description": "The roll (degrees) the beam tries to move a held object to, relative to the base. Resets on grab, but does not message network / other devices.",
+          "range": "-"
+        },
+        {
+          "name": "tractorBeamObjectInBeam",
+          "description": "Indicates whether an object is grabbed by the beam.",
+          "range": "1 or 0"
+        },
+        {
+          "name": "tractorBeamForceApplied",
+          "description": "Indicates the force currently being applied to the grabbed object. Can be used to detect when the grabbed object has been set to the target position.",
+          "range": "-"
+        },
+        {
+          "name": "tractorBeamTorqueApplied",
+          "description": "Indicates the torque currently being applied to the grabbed object. Can be used to detect when the grabbed object has been set to the target rotation.",
+          "range": "-"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "notes": "Tractor Beams are relatively weak compared to Cargo Lock Beams. Attempting to pull or push an object whilst moving through space (depending on the objects weight) will cause the object to move according to loose objects in space. This means it is not feasible to pull or push objects on a set trajectory whilst moving using the Tractor Beam."
+  }
+}

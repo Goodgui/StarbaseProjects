@@ -1,0 +1,33 @@
+
+{
+    "title": "Small Rotary Mount 2",
+    "summary": "A fixed mount for a variety of devices. This device enables YOLOL operation of ship weapons or utility devices such as mining lasers, and can mount two small devices or a single large one (like the mining laser).",
+    "tiers": [
+        {
+            "name": "Type 2 Mount",
+            "size": "96 x 96 x 36 cm",
+            "mass": 1446.6,
+            "volume": 145.39,
+            "corrosionResistance": 330,
+            "composition": {
+                "bastium": "85%",
+                "vokarium": "15%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "modInterfaces",
+                    "description": "The number of mod interfaces available.",
+                    "range": "1"
+                },
+                {
+                    "name": "deviceInterfaces",
+                    "description": "The number of device interfaces available.",
+                    "range": "1"
+                }
+            ],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

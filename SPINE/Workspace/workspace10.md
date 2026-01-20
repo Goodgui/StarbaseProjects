@@ -1,0 +1,32 @@
+IF:1>0THEN:b1a0=:1==1 :b2a0=:1==2 :b3a0=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a1=:1==1 :b2a1=:1==2 :b3a1=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a2=:1==1 :b2a2=:1==2 :b3a2=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a3=:1==1 :b2a3=:1==2 :b3a3=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a4=:1==1 :b2a4=:1==2 :b3a4=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a5=:1==1 :b2a5=:1==2 :b3a5=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a6=:1==1 :b2a6=:1==2 :b3a6=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a7=:1==1 :b2a7=:1==2 :b3a7=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a8=:1==1 :b2a8=:1==2 :b3a8=:1==3 :r=0 :1=-1ENDgoto:aS
+IF:1>0THEN:b1a9=:1==1 :b2a9=:1==2 :b3a9=:1==3 :r=0 :1=-1ENDgoto:aS
+
+IF:2>0THEN:b4a0=:2==4 :b5a0=:2==5 :b6a0=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a1=:2==4 :b5a1=:2==5 :b6a1=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a2=:2==4 :b5a2=:2==5 :b6a2=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a3=:2==4 :b5a3=:2==5 :b6a3=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a4=:2==4 :b5a4=:2==5 :b6a4=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a5=:2==4 :b5a5=:2==5 :b6a5=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a6=:2==4 :b5a6=:2==5 :b6a6=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a7=:2==4 :b5a7=:2==5 :b6a7=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a8=:2==4 :b5a8=:2==5 :b6a8=:2==6 :r=0 :2=-1ENDgoto:aS
+IF:2>0THEN:b4a9=:2==4 :b5a9=:2==5 :b6a9=:2==6 :r=0 :2=-1ENDgoto:aS
+
+IF:3>0THEN:b7a0=:3==7 :b8a0=:3==8 :b9a0=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a1=:3==7 :b8a1=:3==8 :b9a1=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a2=:3==7 :b8a2=:3==8 :b9a2=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a3=:3==7 :b8a3=:3==8 :b9a3=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a4=:3==7 :b8a4=:3==8 :b9a4=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a5=:3==7 :b8a5=:3==8 :b9a5=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a6=:3==7 :b8a6=:3==8 :b9a6=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a7=:3==7 :b8a7=:3==8 :b9a7=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a8=:3==7 :b8a8=:3==8 :b9a8=:3==9 :r=0 :3=-1ENDgoto:aS
+IF:3>0THEN:b7a9=:3==7 :b8a9=:3==8 :b9a9=:3==9 :r=0 :3=-1ENDgoto:aS

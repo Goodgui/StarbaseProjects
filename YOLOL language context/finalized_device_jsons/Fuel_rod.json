@@ -1,0 +1,60 @@
+
+{
+  "title": "Fuel Rods",
+  "summary": "Fuel rods provide generators with the exorium fuel that they require to produce power. They have a convenient meter on their face which indicates both the quantity of stored fuel as well as the active drain, if any. They must be snapped into place in a fuel chamber in order to function. Empty fuel rods can be refilled by placing them into inventory and crafting Generator Fuel Rod (Refill). Tier one (T1) fuel chambers require Nhurgite Fuel Rods, while tier two (T2) and tier three (T3) fuel chambers require Exorium Fuel Rods.",
+  "tiers": [
+    {
+      "name": "Tier 1 Generator Fuel Rod",
+      "size": "192 x 84 x 84 cm",
+      "mass": 2355.5,
+      "volume": 273.9,
+      "corrosionResistance": 475,
+      "composition": {
+        "ajatite": "50%",
+        "bastium": "25%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "StoredRawFuel",
+          "description": "The amount of fuel currently in this rod",
+          "range": "0 - 300000"
+        },
+        {
+          "name": "MaxRawFuel",
+          "description": "The maximum amount of fuel that can be stored in a fuel rod",
+          "range": "300000"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Tier 2 Generator Fuel Rod",
+      "size": "192 x 84 x 84 cm",
+      "mass": 2648.6,
+      "volume": 273.9,
+      "corrosionResistance": 625,
+      "composition": {
+        "aegisium": "50%",
+        "bastium": "25%",
+        "vokarium": "25%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "StoredRawFuel",
+          "description": "The amount of fuel currently in this rod",
+          "range": "0 - 300000"
+        },
+        {
+          "name": "MaxRawFuel",
+          "description": "The maximum amount of fuel that can be stored in a fuel rod",
+          "range": "300000"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {}
+}

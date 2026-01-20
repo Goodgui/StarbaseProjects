@@ -1,0 +1,22 @@
+
+{
+    "title": "Exorium Processing Unit, Leg Structure",
+    "summary": "Leg structure for durable attachment of exorium tank to ships. Not mandatory for tank operation, but usually required to secure tank in place.",
+    "tiers": [
+        {
+            "name": "Exorium Processing Unit, Leg Structure",
+            "size": "576 x 120 x 180 cm",
+            "mass": 12553.03,
+            "volume": 1429.73,
+            "corrosionResistance": 380,
+            "composition": {
+                "ymrium": "80%",
+                "bastium": "20%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

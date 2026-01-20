@@ -1,0 +1,24 @@
+
+{
+    "title": "Fast travel gate core inner body",
+    "summary": "The fast travel gate core inner body accounts for two of the seven components of a properly assembled fast travel gate core. Two are required for the device, placed at opposite ends where they support the outer bodies of the device.",
+    "tiers": [
+        {
+            "name": "Fast travel gate core inner body",
+            "size": "156 x 276 x 276 cm",
+            "mass": 30830.37,
+            "volume": 3188.25,
+            "corrosionResistance": 485,
+            "composition": {
+                "aegisium": "15%",
+                "arkanium": "5%",
+                "charodium": "25%",
+                "vokarium": "55%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

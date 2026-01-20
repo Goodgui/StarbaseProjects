@@ -1,0 +1,25 @@
+
+{
+    "title": "Radiation Shield for Exorium Processing Unit",
+    "summary": "Radiation shield for exorium processing unit. Forms the outer shell for the unit together with 2 end covers, 2 side structures and 2 top/bottom structures.",
+    "tiers": [
+        {
+            "name": "Radiation Shield",
+            "size": "576 x 288 x 72 cm",
+            "mass": 28834.84,
+            "volume": 3284.15,
+            "corrosionResistance": 480,
+            "composition": {
+                "ymrium": "5%",
+                "lukium": "45%",
+                "charodium": "20%",
+                "kutonium": "15%",
+                "aegisium": "15%"
+            },
+            "materials": {},
+            "device_fields": [],
+            "other": {}
+        }
+    ],
+    "other": {}
+}

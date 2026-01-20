@@ -1,0 +1,21 @@
+
+{
+    "title": "Fast travel gate core",
+    "summary": "The fast travel gate core is a complex device that allows passage through warp gates. Though it requires no input power, it must be securely mounted to the ship with each part accounted for and in good condition in order for a ship to be able to use the warp gate. NOTE: The Fast Travel Gate Core is no longer required for using the Fast Travel Gate and can no longer be crafted.",
+    "tiers": [
+        {
+            "name": "Fast travel gate core",
+            "size": "576 x 576 x 288 cm",
+            "mass": 173389,
+            "volume": 17761.1,
+            "corrosionResistance": null,
+            "composition": {},
+            "materials": {},
+            "device_fields": [],
+            "other": {
+                "Assembly": "Each gate core requires the following sub-components to be properly assembled:\n- 2x Fast travel gate core supports\n- 2x Fast travel gate core outer bodies\n- 2x Fast travel gate core inner bodies\n- 1x Fast travel gate core center\nThese sub-components must be bolted together, but do not require any other input. The core of the device has one device field 'TravelCoreAssembled' which indicates if the device is currently capable of warp gate travel."
+            }
+        }
+    ],
+    "other": {}
+}

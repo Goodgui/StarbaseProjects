@@ -1,0 +1,67 @@
+
+{
+  "title": "Generators",
+  "summary": "Generators are one of the most essential parts of any constructs that need generated power. Most spaceships for example need to have a properly assembled generator in order for the ships to function. Every machine or device that requires power must be connected to the generator's socket board via a cable, or otherwise to another source of power such as a battery. A generator is constructed from many modules, and these modules may be assembled in many different variations. The most basic form of a generator consists of a single generator unit, a fuel chamber, a socket board, and a cooling board with cooling cells.",
+  "tiers": [
+    {
+      "name": "Tier 1 - Basic",
+      "size": "",
+      "mass": 0,
+      "volume": 0,
+      "corrosionResistance": 0,
+      "composition": {},
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "Generator Accent Colour": "Blue",
+        "Generator Fuel Chamber Rods Used": "'Nhurgite' Fuel Rods",
+        "Generator Fuel Chamber Heat Generated": 95,
+        "Generator Unit Electricity Generated per Second": 1000,
+        "Generator Unit Heat Generated": 100,
+        "Fuel:Energy Ratio (raw)": "1:33",
+        "Fuel:Energy Ratio (refined)": "1:40"
+      }
+    },
+    {
+      "name": "Tier 2 - Efficient",
+      "size": "",
+      "mass": 0,
+      "volume": 0,
+      "corrosionResistance": 0,
+      "composition": {},
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "Generator Accent Colour": "Red",
+        "Generator Fuel Chamber Rods Used": "'Exorium' Fuel Rods",
+        "Generator Fuel Chamber Heat Generated": 95,
+        "Generator Unit Electricity Generated per Second": 1000,
+        "Generator Unit Heat Generated": 90,
+        "Fuel:Energy Ratio (raw)": "1:50",
+        "Fuel:Energy Ratio (refined)": "1:40"
+      }
+    },
+    {
+      "name": "Tier 3 - Powerful",
+      "size": "",
+      "mass": 0,
+      "volume": 0,
+      "corrosionResistance": 0,
+      "composition": {},
+      "materials": {},
+      "device_fields": [],
+      "other": {
+        "Generator Accent Colour": "Yellow",
+        "Generator Fuel Chamber Rods Used": "'Exorium' Fuel Rods",
+        "Generator Fuel Chamber Heat Generated": 80,
+        "Generator Unit Electricity Generated per Second": 1250,
+        "Generator Unit Heat Generated": 80,
+        "Fuel:Energy Ratio (raw)": "1:62.5",
+        "Fuel:Energy Ratio (refined)": "1:50"
+      }
+    }
+  ],
+  "other": {
+    "Heat and cooling description": "Generator units and fuel chambers produce heat while working, which can be cooled passively, by coolant cells or by radiators. The heat produced is directly related to the current unit rate, so at 50 rate the generator unit or fuel chamber produces 50% of the heat. If a generator overheats it will reset it's rate to 0."
+  }
+}

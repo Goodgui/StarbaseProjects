@@ -1,0 +1,149 @@
+
+{
+    "title": "Grid Display",
+    "summary": "Grid displays are general-use information screens players can use YOLOL to display all sorts of information or symbols on, for a variety of reasons ranging from simple text readouts to complex data representations. Grid Displays can used by attaching them to a Control table.",
+    "tiers": [
+        {
+            "name": "Grid Display Basic",
+            "size": "48 x 48 x 3 cm",
+            "mass": 62.57,
+            "volume": 6.91,
+            "corrosionResistance": 510,
+            "composition": {
+                "vokarium": "60%",
+                "bastium": "15.02%",
+                "ajatite": "14.99%",
+                "nhurgite": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "GridDisplayOnState",
+                    "description": "Turns the entire screen on/off",
+                    "range": "0/1, 0 is off, everything else is on."
+                },
+                {
+                    "name": "GridDisplayTextHue",
+                    "description": "Sets the colour",
+                    "range": "0 - 360"
+                },
+                {
+                    "name": "CursorX",
+                    "description": "Sets the X value of the square the edit cursor is at",
+                    "range": "1 - 25"
+                },
+                {
+                    "name": "CursorY",
+                    "description": "Sets the Y value of the square the edit cursor is at",
+                    "range": "1 - 25"
+                },
+                {
+                    "name": "ShowCursor",
+                    "description": "Sets whether to highlight the grid square the cursor is placed on.",
+                    "range": "0/1"
+                },
+                {
+                    "name": "MoveCursor",
+                    "description": "When enabled cursor automatically moves to next grid square after inputting max length string.",
+                    "range": "0/1"
+                },
+                {
+                    "name": "ClearGrid",
+                    "description": "When enabled contents of the display is cleared. Cursor Moves to first cell of the grid.",
+                    "range": "0/1"
+                },
+                {
+                    "name": "Input",
+                    "description": "Adjusts the screen contents starting from the cursor's grid square",
+                    "range": "String: inputs text one character per square, wrapping automatically to next line start when reaching end of line, top left when reaching end of grid"
+                }
+            ],
+            "other": {
+                "electricIn": "0.01 e/s"
+            }
+        },
+        {
+            "name": "Grid Display Advanced",
+            "size": "48 x 48 x 3 cm",
+            "mass": 59.77,
+            "volume": 6.91,
+            "corrosionResistance": 570,
+            "composition": {
+                "vokarium": "39.99%",
+                "arkanium": "19.99%",
+                "bastium": "15.03%",
+                "ajatite": "14.99%",
+                "nhurgite": "10%"
+            },
+            "materials": {},
+            "device_fields": [
+                {
+                    "name": "GridDisplayOnState",
+                    "description": "Turns the entire screen on/off",
+                    "range": "0/1, 0 is off, everything else is on."
+                },
+                {
+                    "name": "SelectedLayer",
+                    "description": "Selects the layer to make changes to",
+                    "range": "1 - 3"
+                },
+                {
+                    "name": "GridLayerTextHue",
+                    "description": "Sets the hue colour of the layer's contents",
+                    "range": "0 - 360"
+                },
+                {
+                    "name": "LayerGridSize",
+                    "description": "Scales the grid on the selected layer - effectively setting font size",
+                    "range": "1 - 25"
+                },
+                {
+                    "name": "LayerGridOffsetX",
+                    "description": "Sets the grid's X offset from the screen's middle",
+                    "range": "0 - 24"
+                },
+                {
+                    "name": "LayerGridOffsetY",
+                    "description": "Sets the grid's Y offset from the screen's middle",
+                    "range": "0 - 24"
+                },
+                {
+                    "name": "CursorX",
+                    "description": "Sets the X value of the square the edit cursor is at - cursor is layer-specific",
+                    "range": "1 - 25"
+                },
+                {
+                    "name": "CursorY",
+                    "description": "Sets the Y value of the square the edit cursor is at - cursor is layer-specific",
+                    "range": "1 - 25"
+                },
+                {
+                    "name": "ShowCursor",
+                    "description": "Sets whether to highlight the grid square the cursor is placed on on the active layer",
+                    "range": "0/1"
+                },
+                {
+                    "name": "MoveCursor",
+                    "description": "When enabled cursor automatically moves to next grid square after inputting max length string.",
+                    "range": "0/1"
+                },
+                {
+                    "name": "ClearLayerGrid",
+                    "description": "When enabled contents of the display is cleared. Cursor Moves to first cell of the grid.",
+                    "range": "0/1"
+                },
+                {
+                    "name": "Input",
+                    "description": "Adjusts the screen contents starting from the cursor's grid square",
+                    "range": "String: inputs text one character per square, wrapping automatically to next line start when reaching end of line, top left when reaching end of grid. Number: 0 clears layer contents and resets all layer-specific values, others act as references to a picture library and draw the referred to picture within the selected square"
+                }
+            ],
+            "other": {
+                "electricIn": "0.01 e/s"
+            }
+        }
+    ],
+    "other": {
+        "basicInformation": "Displays with a 25x25 grid, with each square containing one text character. The player may use the device's fields to edit contents of the screen. Select the grid square to edit by moving a 'cursor' to the correct square, identified with X/Y values. Adjust the input-field to add content to the grid: Text: inserts one character of the input text per square, wrapping to next line at line end, wrapping back to beginning at last square. Extended Features: Grid Displays with Layers. Player may use the universal tool or YOLOL to select the layer they are manipulating. Each screen has a set amount of maximum layers of information on it. Player may control the size and position offset from centre of each grid. Grids may extend outside the boundaries of the physical screen - content on squares out of the bounds is not drawn."
+    }
+}

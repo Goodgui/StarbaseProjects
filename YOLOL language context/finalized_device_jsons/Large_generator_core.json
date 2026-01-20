@@ -1,0 +1,70 @@
+
+{
+  "title": "Large Generator Core",
+  "summary": "Core of the large generator unit, positioned inside the outer shell. Creates electricity and waste heat from processed fuel provided by Exorium Processing Unit.",
+  "tiers": [
+    {
+      "name": "Large Generator Core",
+      "size": "576 x 576 x 576 cm",
+      "mass": 28930.89,
+      "volume": 3295.09,
+      "corrosionResistance": 473,
+      "composition": {
+        "ymrium": "25%",
+        "charodium": "21%",
+        "lukium": "12%",
+        "vokarium": "23%",
+        "arkanium": "11%",
+        "corazium": "8%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "ElectricityProduction",
+          "description": "Current electrical output",
+          "range": "0 - 70,000"
+        },
+        {
+          "name": "HeatProduction",
+          "description": "Current heat output",
+          "range": "0 - 2,560"
+        },
+        {
+          "name": "GeneratorUnitRateLimit",
+          "description": "Maximum electrical output, expressed as a percentage",
+          "range": "0 - 100"
+        },
+        {
+          "name": "GeneratorUnitRate",
+          "description": "Current electrical output, expressed as a percentage",
+          "range": "0 - 100"
+        },
+        {
+          "name": "GeneratorUnitStoredHeat",
+          "description": "Amount of heat stored inside the generator core",
+          "range": "0 - 1,500"
+        },
+        {
+          "name": "GeneratorUnitMaxStoredHeat",
+          "description": "Maximum value for heat storage",
+          "range": "0 - 1,500"
+        }
+      ],
+      "other": {
+        "electricOut": "70,000 per second",
+        "heatGeneration": "2,560 per second",
+        "heatCapacity": "1,500",
+        "heatDissipation": "5 per second",
+        "heatTransfer": "75 per second (to radiator)",
+        "modInterfaces": "6"
+      }
+    }
+  ],
+  "other": {
+    "Resource details": {
+      "Max rate without external cooling": "approx. 3%",
+      "Max rate with radiators": "approx. 53%",
+      "Needs": "2 heat sinks and 1 radiator block to run at 100%"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+
+{
+  "title": "Radiators",
+  "summary": "Radiators are very effective options for sustained cooling, but often they require heatsinks to reach their full potential. Each section attached extends the radiator's maximum performance without requiring additional mounting slots. Radiators can be used in conjunction with cooling racks, but it is not required.",
+  "tiers": [
+    {
+      "name": "Radiator base",
+      "size": "72 x 72 x 48 cm",
+      "mass": 1404.8,
+      "volume": 141.19,
+      "corrosionResistance": 310,
+      "composition": {
+        "bastium": "20%",
+        "vokarium": "30%",
+        "charodium": "50%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "RadiatorHeatDissipation",
+          "description": "Current radiation rate for this radiator base",
+          "range": "0 - 1500"
+        },
+        {
+          "name": "RadiatorStoredHeat",
+          "description": "Current amount of heat in this radiator base",
+          "range": "0 - RadiatorMaxStoredHeat"
+        },
+        {
+          "name": "RadiatorMaxStoredHeat",
+          "description": "Maximum amount of heat that can be stored in the radiator base",
+          "range": "1500"
+        }
+      ],
+      "other": {}
+    },
+    {
+      "name": "Radiator extension",
+      "size": "72 x 72 x 24 cm",
+      "mass": 533.3,
+      "volume": 53.60,
+      "corrosionResistance": 310,
+      "composition": {
+        "bastium": "20%",
+        "vokarium": "30%",
+        "charodium": "50%"
+      },
+      "materials": {},
+      "device_fields": [
+        {
+          "name": "RadiatorHeatDissipation",
+          "description": "Current radiation rate for this radiator extension",
+          "range": "0 - 750"
+        },
+        {
+          "name": "RadiatorStoredHeat",
+          "description": "Current amount of heat in this radiator extension",
+          "range": "0 - RadiatorMaxStoredHeat"
+        },
+        {
+          "name": "RadiatorMaxStoredHeat",
+          "description": "Maximum amount of heat that can be stored in the radiator extension",
+          "range": "1500"
+        }
+      ],
+      "other": {}
+    }
+  ],
+  "other": {
+    "basic_usage": [
+      "Radiator Bases can be mounted on hardpoints and Radiator Extensions can be mounted to Radiator Bases or other Extensions.",
+      "Radiator Bases have one device interface and two modular output interfaces (where you can connect Radiator Extensions' input interface).",
+      "Radiator Extensions have one input (side with colored bolting spots) and one output interface.",
+      "Both Bases and Extensions can also be mounted on generators, fuelchambers or heatsinks, but that might be unintended behaviour.",
+      "Radiators remove heat transferred to them by heat producers and heatsinks.",
+      "Heat is transferred through pipes or connected devices.",
+      "Note: Devices have a limit to how much of their heat they can transfer to radiators (default 75, heatsinks 750 - can be added together)."
+    ]
+  }
+}
